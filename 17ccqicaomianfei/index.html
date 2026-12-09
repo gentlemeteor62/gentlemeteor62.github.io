@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17c.c 起草_免费在线起草文档_17c.c免费起草工具</title>
+<meta name="description" content="17c.c 起草提供免费在线文档起草服务，涵盖合同、公文、方案与笔记模板，支持在线编辑、格式规范与多端同步，帮助个人与企业高效完成文字起草工作。">
+<meta name="keywords" content="17c.c 起草,免费起草,在线起草文档,免费文档起草工具">
+<meta name="robots" content="index,follow">
+<meta name="author" content="17c.c 起草">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="17c.c 起草_免费在线起草文档_17c.c免费起草工具">
+<meta property="og:description" content="17c.c 起草提供免费在线文档起草服务，涵盖合同、公文、方案与笔记模板，支持在线编辑、格式规范与多端同步。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "17c.c 起草",
+  "url": "https://www.example.com/",
+  "description": "17c.c 起草是一个免费在线文档起草平台，提供合同、公文、方案与笔记等模板与在线编辑功能。",
+  "foundingDate": "2019-03-12",
+  "areaServed": "CN",
+  "knowsAbout": ["在线起草", "免费文档模板", "合同起草", "公文写作"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5fa8;
+  --brand-deep:#154271;
+  --brand-soft:#e6f0fa;
+  --accent:#e07b39;
+  --accent-soft:#fdeee2;
+  --ink:#1c2733;
+  --ink-2:#41505f;
+  --line:#d8e2ec;
+  --bg:#f7fafd;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,66,113,.09);
+  --maxw:1140px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0 0 1em;padding-left:1.2em;color:var(--ink-2);}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 5vw;}
+.section{padding:3.4rem 0;}
+.section--tight{padding:2.4rem 0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:.25rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s ease;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);text-decoration:none;}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-links{display:flex;align-items:center;gap:1.5rem;list-style:none;margin:0;padding:0;}
+.nav-links a{font-size:.95rem;color:var(--ink-2);font-weight:500;}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:.6rem 0 1rem;}
+.mobile-menu.open{display:block;}
+.mobile-menu a{display:block;padding:.6rem .3rem;color:var(--ink-2);border-bottom:1px dashed var(--line);}
+.mobile-menu a:hover{color:var(--brand);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#1f5fa8 0%,#154271 62%,#0f2f52 100%);
+  color:#fff;padding:4.2rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(224,123,57,.32),transparent 68%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero p{color:#d7e6f6;font-size:1.02rem;}
+.hero .eyebrow{background:rgba(255,255,255,.16);color:#fff;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.hero .btn-primary{background:var(--accent);color:#fff;}
+.hero .btn-primary:hover,.hero .btn-primary:focus-visible{background:#c96624;color:#fff;}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.7);}
+.hero .btn-ghost:hover,.hero .btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1.02rem;margin-bottom:.5rem;}
+.hero-card ul{color:#cfe0f2;padding-left:1.1rem;margin:0;font-size:.92rem;}
+.hero-card li{margin-bottom:.35rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats div span{font-size:.82rem;color:#b9d2ec;}
+
+/* generic cards */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;transition:.28s ease;box-shadow:0 1px 0 rgba(21,66,113,.03);
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d2ec;}
+.card h3{margin-bottom:.4rem;}
+.card p{font-size:.94rem;margin-bottom:.5rem;}
+.tag{
+  display:inline-block;font-size:.76rem;color:var(--brand-deep);background:var(--brand-soft);
+  padding:.15rem .62rem;border-radius:999px;margin:0 .35rem .35rem 0;
+}
+.price{color:var(--accent);font-weight:700;}
+
+/* features */
+.feature{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.feature .card{text-align:left;}
+.feature .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.1rem;height:2.1rem;border-radius:9px;background:var(--brand-soft);
+  color:var(--brand-deep);font-weight:700;margin-bottom:.7rem;font-size:.9rem;
+}
+
+/* section headers */
+.sec-head{max-width:720px;margin-bottom:1.9rem;}
+.sec-head p{font-size:.98rem;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 240px;padding:.62rem .95rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.search-tip{font-size:.86rem;color:var(--accent);min-height:1.2em;margin-bottom:.6rem;}
+
+/* article list */
+.article-item{
+  display:flex;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;margin-bottom:1rem;transition:.25s ease;align-items:flex-start;
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:#b9d2ec;transform:translateY(-2px);}
+.article-thumb{width:86px;height:86px;border-radius:10px;flex:none;object-fit:cover;background:var(--brand-soft);}
+.article-body{flex:1;min-width:0;}
+.article-body h3{font-size:1.04rem;margin-bottom:.3rem;}
+.article-body p{font-size:.9rem;margin-bottom:.45rem;}
+.meta{font-size:.8rem;color:#6b7c8d;display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;}
+.meta a{font-size:.8rem;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;}
+
+/* quote */
+.quote{
+  background:var(--brand-soft);border-left:5px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.5rem 1.6rem;
+}
+.quote p{color:var(--brand-deep);font-size:1.02rem;margin:0;}
+
+/* stats band */
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.band .grid{grid-template-columns:repeat(4,1fr);text-align:center;gap:1rem;}
+.band strong{display:block;font-size:1.9rem;color:var(--brand);font-weight:800;}
+.band span{font-size:.86rem;color:var(--ink-2);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-size:.98rem;font-weight:600;
+  color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:none;font-size:1.1rem;}
+.faq-item.open .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{font-size:.92rem;margin:0;padding-bottom:1rem;}
+
+/* footer */
+.site-footer{background:#12283f;color:#b9cbdd;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.site-footer a{color:#d7e6f6;}
+.site-footer a:hover{color:#fff;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.42rem;font-size:.88rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8fa6bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translateX(-50%) translateY(20px);
+  background:#12283f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover,.to-top:focus-visible{background:var(--brand-deep);outline:3px solid var(--accent);outline-offset:2px;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.84rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#b65414;}
+.fav-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,47,82,.55);display:none;
+  align-items:center;justify-content:center;padding:5vw;z-index:300;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.92rem;}
+.modal-close{margin-top:1rem;}
+.media-card img{width:100%;height:170px;object-fit:cover;border-radius:10px;margin-bottom:.8rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .feature{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .band .grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-links{display:none;}
+  .nav-toggle{display:inline-flex;align-items:center;}
+  .nav-cta{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .feature,.steps{grid-template-columns:1fr;}
+  .hero{padding:2.8rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .article-thumb{width:64px;height:64px;}
+  .section{padding:2.4rem 0;}
+  .band .grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>17c.c 起草</a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#templates">免费模板</a></li>
+          <li><a href="#library">起草文库</a></li>
+          <li><a href="#guide">起草指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#templates">免费开始起草</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="展开导航菜单">☰ 菜单</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#overview">平台概览</a>
+      <a href="#templates">免费模板</a>
+      <a href="#library">起草文库</a>
+      <a href="#guide">起草指引</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">免费在线起草 · 2026 全新版本</span>
+          <h1 id="heroTitle">17c.c 起草：免费在线文档起草平台</h1>
+          <p>17c.c 起草专注于让文字工作更轻省。从合同条款、行政公文到项目方案与学习笔记，平台提供结构化模板、规范排版与在线协同能力，全部免费开放使用。无需安装客户端，打开浏览器即可开始起草，草稿自动保存，多端随时继续。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#templates">浏览免费模板</a>
+            <a class="btn btn-ghost" href="#guide">查看起草指引</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>1,200+</strong><span>免费起草模板</span></div>
+            <div><strong>86 万</strong><span>累计草稿份数</span></div>
+            <div><strong>4.8 / 5</strong><span>用户使用评分</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="平台能力速览">
+          <h3>今日热门起草方向</h3>
+          <ul>
+            <li>劳动合同补充协议起草</li>
+            <li>年度工作总结与述职材料</li>
+            <li>项目立项方案与预算说明</li>
+            <li>会议纪要与决议记录</li>
+            <li>个人简历与自我介绍信</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台概览 -->
+  <section class="section" id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台概览</span>
+        <h2 id="overviewTitle">为什么选择 17c.c 起草完成日常文字工作</h2>
+        <p>17c.c 起草把「起草」这件事拆解为选模板、填内容、校格式、存版本四步，让不熟悉写作规范的人也能产出结构完整、表述得体的文档。平台坚持免费原则，基础起草与模板下载不设门槛。</p>
+      </div>
+      <div class="feature">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>模板结构完整</h3>
+          <p>每份模板标注适用场景、必备条款与常见风险提示，起草时只需按提示补全信息，避免遗漏关键段落。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>格式自动规范</h3>
+          <p>标题层级、编号序列、落款日期由系统按行业惯例预置，导出后可直接用于打印、盖章或提交审批。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>版本随改随存</h3>
+          <p>草稿自动保存并保留修改轨迹，多人先后起草同一份文档时，可回溯每一版内容，减少沟通成本。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>完全免费使用</h3>
+          <p>免费版覆盖起草、预览、导出与分享全流程，不限制模板下载次数，适合学生、职员与小微团队使用。</p>
+        </article>
+      </div>
+      <div class="quote" style="margin-top:1.8rem;">
+        <p>起草不是复制粘贴，而是把想法整理成他人能读懂的结构。17c.c 起草提供的不是成品，而是让成品更容易被写出来的路径。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="section section--tight band" aria-label="平台数据">
+    <div class="wrap">
+      <div class="grid">
+        <div><strong>1,200+</strong><span>免费模板数量</span></div>
+        <div><strong>86 万</strong><span>累计创建草稿</span></div>
+        <div><strong>32 类</strong><span>覆盖文书场景</span></div>
+        <div><strong>9 秒</strong><span>平均打开草稿速度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 免费模板 -->
+  <section class="section" id="templates" aria-labelledby="templatesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">免费模板</span>
+        <h2 id="templatesTitle">按场景挑选免费模板，直接开始起草</h2>
+        <p>点击标签可筛选不同类别的模板。所有模板在 17c.c 起草平台内均可免费打开、编辑与导出，起草过程中可随时返回列表更换版本。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="tplSearch" placeholder="搜索模板，例如：合同、纪要、简历" aria-label="搜索免费起草模板">
+        <button class="btn btn-primary" id="tplSearchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-tip" id="searchTip" aria-live="polite"></p>
+
+      <div class="filter-bar" role="group" aria-label="模板分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="contract">合同文书</button>
+        <button class="chip" data-cat="office">行政公文</button>
+        <button class="chip" data-cat="plan">项目方案</button>
+        <button class="chip" data-cat="personal">个人材料</button>
+      </div>
+
+      <div class="grid grid-3" id="tplGrid">
+        <article class="card tpl-card" data-cat="contract" data-keywords="劳动合同 补充协议 用工">
+          <div><span class="tag">合同文书</span><span class="tag">免费</span></div>
+          <h3>劳动合同补充协议</h3>
+          <p>适用于岗位调整、薪酬结构变更等情形，包含变更事项、生效时间与双方确认条款，起草时按实际情况勾选填写。</p>
+          <p class="price">免费使用 · 3 分钟起稿</p>
+        </article>
+        <article class="card tpl-card" data-cat="contract" data-keywords="采购 供货 协议 采购合同">
+          <div><span class="tag">合同文书</span><span class="tag">免费</span></div>
+          <h3>小额采购供货协议</h3>
+          <p>针对单笔金额较小的货物采购，列明品名、数量、单价、交付方式与验收标准，适合个体商户与小型工作室起草使用。</p>
+          <p class="price">免费使用 · 4 分钟起稿</p>
+        </article>
+        <article class="card tpl-card" data-cat="office" data-keywords="会议纪要 决议 记录">
+          <div><span class="tag">行政公文</span><span class="tag">免费</span></div>
+          <h3>会议纪要与决议记录</h3>
+          <p>按时间、地点、参会人、议题、结论五段式组织，附待办事项责任人栏，方便会后跟进与归档。</p>
+          <p class="price">免费使用 · 2 分钟起稿</p>
+        </article>
+        <article class="card tpl-card" data-cat="office" data-keywords="通知 公告 行政 发布">
+          <div><span class="tag">行政公文</span><span class="tag">免费</span></div>
+          <h3>内部通知与公告</h3>
+          <p>提供发布范围、执行时间、联系窗口等要素，语言风格偏向简明正式，适合制度调整、活动安排等日常通知起草。</p>
+          <p class="price">免费使用 · 2 分钟起稿</p>
+        </article>
+        <article class="card tpl-card" data-cat="plan" data-keywords="项目 立项 方案 预算">
+          <div><span class="tag">项目方案</span><span class="tag">免费</span></div>
+          <h3>项目立项方案</h3>
+          <p>包含背景、目标、实施路径、资源需求与风险预案五大部分，帮助起草人把想法落到可评估的文本上。</p>
+          <p class="price">免费使用 · 6 分钟起稿</p>
+        </article>
+        <article class="card tpl-card" data-cat="plan" data-keywords="复盘 总结 项目 回顾">
+          <div><span class="tag">项目方案</span><span class="tag">免费</span></div>
+          <h3>项目复盘总结</h3>
+          <p>按结果、过程、偏差、经验四个维度展开，附数据看板说明区，适合阶段性汇报或结项材料起草。</p>
+          <p class="price">免费使用 · 5 分钟起稿</p>
+        </article>
+        <article class="card tpl-card" data-cat="personal" data-keywords="简历 求职 个人 自我介绍">
+          <div><span class="tag">个人材料</span><span class="tag">免费</span></div>
+          <h3>求职简历与自荐信</h3>
+          <p>提供教育、经历、技能、项目四个信息区，并根据行业给出措辞建议，避免堆砌形容词式表达。</p>
+          <p class="price">免费使用 · 5 分钟起稿</p>
+        </article>
+        <article class="card tpl-card" data-cat="personal" data-keywords="述职 总结 年度 个人材料">
+          <div><span class="tag">个人材料</span><span class="tag">免费</span></div>
+          <h3>年度述职报告</h3>
+          <p>围绕履职情况、成果数据、问题反思与来年计划组织内容，附常用句式提示，让叙述更有条理。</p>
+          <p class="price">免费使用 · 6 分钟起稿</p>
+        </article>
+      </div>
+      <p class="search-tip" id="noResult" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 起草文库 -->
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">起草文库</span>
+        <h2 id="libraryTitle">近期更新的起草资讯与使用解析</h2>
+        <p>收录与免费起草相关的实践记录、模板解析与使用心得。每篇内容均可点赞与收藏，方便在 17c.c 起草平台内建立自己的阅读清单。</p>
+      </div>
+
+      <div id="articleList">
+        <article class="article-item">
+          <img class="article-thumb" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=200&q=60" alt="桌面上的合同文本与签字笔，用于合同起草场景" loading="lazy" width="86" height="86">
+          <div class="article-body">
+            <h3>合同起草中最容易被忽略的三处表述</h3>
+            <p>时间节点、验收口径与违约责任是合同起草最容易含糊的三处。本文结合常见模板，说明如何用更明确的句子替换模糊表达，让双方理解保持一致。</p>
+            <div class="meta">
+              <span>2026-11-18</span>
+              <button class="like-btn" type="button" data-count="126">赞 <span>126</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+              <button class="btn btn-ghost copy-btn" type="button" style="padding:.28rem .8rem;font-size:.8rem;">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img class="article-thumb" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=200&q=60" alt="办公桌前的会议记录本，用于会议纪要起草" loading="lazy" width="86" height="86">
+          <div class="article-body">
+            <h3>会议纪要如何做到「会后能直接执行」</h3>
+            <p>纪要不是录音的文字版，而是决定的承载。本文整理一套纪要起草顺序：先定结论、再列分工、最后补背景，让阅读者三分钟内知道要做什么。</p>
+            <div class="meta">
+              <span>2026-11-25</span>
+              <button class="like-btn" type="button" data-count="204">赞 <span>204</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+              <button class="btn btn-ghost copy-btn" type="button" style="padding:.28rem .8rem;font-size:.8rem;">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img class="article-thumb" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=200&q=60" alt="阅读与笔记场景，用于个人材料与简历起草" loading="lazy" width="86" height="86">
+          <div class="article-body">
+            <h3>免费模板怎么选：从场景出发而不是从标题出发</h3>
+            <p>同一类文书往往有多种模板，挑选时先确认读者是谁、用于什么环节、需要多长篇幅，再决定结构。本文给出一张简单的判断清单。</p>
+            <div class="meta">
+              <span>2026-12-01</span>
+              <button class="like-btn" type="button" data-count="89">赞 <span>89</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+              <button class="btn btn-ghost copy-btn" type="button" style="padding:.28rem .8rem;font-size:.8rem;">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem;">
+        <article class="card media-card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="团队围坐讨论项目方案，对应项目立项起草场景" loading="lazy">
+          <h3>项目立项起草：把目标写成可衡量的句子</h3>
+          <p>立项方案里最常见的弱项是目标含糊。把「提升产品体验」改为「三个月内将首屏加载时间控制在 1.5 秒内」，评审时才更容易获得资源支持。17c.c 起草的立项模板在目标栏设置了示例提示，起草时可直接对照修改。</p>
+        </article>
+        <article class="card media-card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=60" alt="数据图表与文档并排，用于年度总结与述职起草" loading="lazy">
+          <h3>年度述职起草：用数据替代情绪</h3>
+          <p>述职报告的说服力来自可核对的事实。建议先列出本年度完成的十件事，再为每件事补一条量化结果，最后按重要性排序，叙述自然清晰。模板中预留的数据栏位可帮助起草人避免遗漏关键指标。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 起草指引 -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">起草指引</span>
+        <h2 id="guideTitle">四步完成一份可用的起草稿</h2>
+        <p>无论使用哪一类免费模板，17c.c 起草都建议遵循相同的四个步骤，让文档从空白到可提交有一条清晰的路径。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认读者与用途</h3>
+          <p>先想清楚文档交给谁、用于审批还是备案、是否需要盖章。读者不同，语气与信息密度也不同。</p>
+        </div>
+        <div class="step">
+          <h3>选择匹配模板</h3>
+          <p>在免费模板区按场景筛选，优先选择结构完整、带有填写提示的版本，减少后期返工。</p>
+        </div>
+        <div class="step">
+          <h3>逐段补全事实</h3>
+          <p>人名、日期、金额、数量等要素必须准确，其余描述尽量简短，避免使用无法核实的形容词。</p>
+        </div>
+        <div class="step">
+          <h3>通读并校对格式</h3>
+          <p>检查编号连续、标题层级与落款位置，导出前预览一次，确保打印与线上阅读都清晰。</p>
+        </div>
+      </div>
+      <div class="quote" style="margin-top:1.8rem;">
+        <p>起草的质量取决于信息是否完整、表述是否明确，而不是辞藻是否华丽。17c.c 起草把这两点作为模板设计的第一原则。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于 17c.c 免费起草的疑问解答</h2>
+        <p>以下问题来自平台使用者的高频提问，点击标题即可展开查看。若仍有疑问，可通过页面底部的联系方式与我们沟通。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">17c.c 起草真的完全免费吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>是的。模板浏览、在线起草、自动保存、导出与分享均免费开放，不限制模板下载次数。平台不通过隐藏收费项目限制基础起草功能。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">使用免费模板起草的文档可以直接对外使用吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>模板提供的是通用结构与表述框架，具体条款需结合实际情况修改。涉及金额、责任与法律效力的文书，建议在起草完成后由相关专业人士复核。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">草稿会自动保存吗？换设备后还能继续吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>草稿在编辑过程中自动保存，登录同一账号后可在手机、平板与电脑之间继续起草，修改记录会按版本保留，便于回看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">平台是否提供行业专用的起草支持？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>目前覆盖合同文书、行政公文、项目方案与个人材料四大类共三十二种细分场景，并持续根据使用者反馈补充。可在模板区搜索具体行业名称查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">起草内容会公开或被他人看到吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>草稿默认仅本人可见。只有在主动分享链接或导出后才会离开个人空间，分享链接也可随时关闭，确保内容处于可控范围。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--tight" id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="card" style="text-align:center;padding:2.4rem 1.6rem;">
+        <h2 id="ctaTitle" style="margin-bottom:.5rem;">现在就开始你的免费起草</h2>
+        <p style="max-width:640px;margin:0 auto 1.4rem;">不论是一份通知、一份方案，还是一段需要反复琢磨的自我介绍，17c.c 起草都愿意成为你落笔的第一张纸。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:0;">
+          <a class="btn btn-primary" href="#templates">进入免费模板区</a>
+          <button class="btn btn-ghost" type="button" id="contactBtn">获取起草建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>17c.c 起草</h3>
+        <p style="color:#a9c0d6;font-size:.88rem;">免费在线文档起草平台，提供合同文书、行政公文、项目方案与个人材料模板，帮助个人与团队更高效地完成文字工作。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#templates">免费模板</a></li>
+          <li><a href="#library">起草文库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用支持</h3>
+        <ul>
+          <li><a href="#guide">起草指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>模板免费使用</li>
+          <li>草稿自动保存</li>
+          <li>内容仅本人可见</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 17c.c 起草 · 免费在线起草服务</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">获取起草建议</h3>
+    <p id="modalText">请描述你需要起草的文书类型、使用场景与期望篇幅，我们会整理对应的模板入口与结构建议，方便你直接在 17c.c 起草平台内开始撰写。</p>
+    <p style="font-size:.86rem;color:#6b7c8d;">示例：需要一份面向供应商的小额采购协议，金额在三万元以内，希望条款简洁、便于双方签字确认。</p>
+    <button class="btn btn-primary modal-close" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mobileMenu = document.getElementById('mobileMenu');
+  if(navToggle && mobileMenu){
+    navToggle.addEventListener('click', function(){
+      var isOpen = mobileMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      navToggle.textContent = isOpen ? '✕ 关闭' : '☰ 菜单';
+    });
+    mobileMenu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mobileMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 模板筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.tpl-card');
+  var tplSearch = document.getElementById('tplSearch');
+  var tplSearchBtn = document.getElementById('tplSearchBtn');
+  var searchTip = document.getElementById('searchTip');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (tplSearch && tplSearch.value ? tplSearch.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q){
+      searchTip.textContent = visible > 0 ? '找到 ' + visible + ' 个与「' + q + '」相关的免费模板。' : '';
+    }else{
+      searchTip.textContent = '';
+    }
+    if(noResult){
+      noResult.textContent = visible === 0 ? '暂未匹配到相关模板，试试「合同」「纪要」「简历」等关键词。' : '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if(tplSearchBtn){
+    tplSearchBtn.addEventListener('click', function(){
+      applyFilter();
+      if(tplSearch && tplSearch.value.trim()){
+        showToast('已按关键词筛选模板');
+      }else{
+        showToast('请输入关键词后再搜索');
+      }
+    });
+  }
+  if(tplSearch){
+    tplSearch.addEventListener('input', applyFilter);
+    tplSearch.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var active = btn.classList.toggle('active');
+      var num = active ? base + 1 : base;
+      if(span) span.textContent = num;
+      showToast(active ? '感谢点赞，已记录你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入你的收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = window.location.href.split('#')[0];
+      function done(){
+        btn.textContent = '已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          var oa = other.querySelector('.faq-a');
+          var oq = other.querySelector('.faq-q');
+          if(oa) oa.style.maxHeight = '0px';
+          if(oq) oq.setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 联系弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var contactBtn = document.getElementById('contactBtn');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    if(modalMask) modalMask.classList.add('show');
+    if(modalClose) modalClose.focus();
+  }
+  function closeModal(){
+    if(modalMask) modalMask.classList.remove('show');
+  }
+  if(contactBtn) contactBtn.addEventListener('click', openModal);
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modalMask){
+    modalMask.addEventListener('click', function(e){
+      if(e.target === modalMask) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+})();
+</script>
+</body>
+  </html>
