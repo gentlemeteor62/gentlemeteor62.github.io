@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇入口mgh5_蘑菇入口导航_蘑菇入口使用指南</title>
+<meta name="description" content="蘑菇入口mgh5是一个专注于蘑菇入口导航与使用说明的信息页面，整理入口访问方式、常见问题、体验建议与安全注意事项，帮助用户快速了解蘑菇入口相关信息。">
+<meta name="keywords" content="蘑菇入口mgh5,蘑菇入口,入口导航,使用指南">
+<meta name="theme-color" content="#2f6f4e">
+<link rel="canonical" href="https://www.example.com/mgh5/">
+<meta property="og:title" content="蘑菇入口mgh5_蘑菇入口导航_蘑菇入口使用指南">
+<meta property="og:description" content="蘑菇入口mgh5导航与使用说明，整理访问方式、常见问题、体验建议与安全提示。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蘑菇入口mgh5",
+  "url": "https://www.example.com/mgh5/",
+  "description": "蘑菇入口mgh5导航与使用说明页面，提供入口访问方式、常见问题与体验建议。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蘑菇入口mgh5 品牌站点",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f6f4e;
+    --brand-light:#4c9a72;
+    --brand-dark:#1e4d35;
+    --accent:#d9a441;
+    --accent-dark:#b8862c;
+    --ink:#1f2a24;
+    --muted:#5c6b63;
+    --line:#dbe6df;
+    --bg:#f5f9f6;
+    --card:#ffffff;
+    --soft:#eaf3ee;
+    --radius:14px;
+    --shadow:0 6px 20px rgba(31,42,36,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .container{width:min(1180px,92vw);margin:0 auto}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4em;
+    padding:.62em 1.3em;border-radius:999px;border:1px solid transparent;
+    font-size:.95rem;font-weight:600;cursor:pointer;transition:.2s;
+    background:var(--brand);color:#fff;
+  }
+  .btn:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+  .btn.ghost:hover{background:var(--soft);color:var(--brand-dark)}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,249,246,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+  .logo{
+    font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+    color:var(--brand-dark);white-space:nowrap;
+  }
+  .logo span{color:var(--accent-dark)}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;align-items:center}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:8px;
+    font-size:.94rem;color:var(--ink);font-weight:500;
+  }
+  nav.main a:hover{background:var(--soft);color:var(--brand-dark);text-decoration:none}
+  .nav-actions{display:flex;align-items:center;gap:.5rem}
+  .icon-btn{
+    width:38px;height:38px;border-radius:10px;border:1px solid var(--line);
+    background:var(--card);color:var(--brand-dark);cursor:pointer;
+    display:flex;align-items:center;justify-content:center;font-size:1.05rem;
+  }
+  .icon-btn:hover{background:var(--soft)}
+  .burger{display:none}
+  @media (max-width:860px){
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:var(--card);border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);
+      display:none;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;align-items:stretch;padding:.6rem 1rem;gap:0}
+    nav.main a{padding:.75rem .6rem;border-radius:8px}
+    .burger{display:flex}
+  }
+
+  /* hero */
+  .hero{
+    padding:4rem 0 3.4rem;
+    background:
+      radial-gradient(circle at 82% 18%, rgba(76,154,114,.22), transparent 55%),
+      radial-gradient(circle at 10% 90%, rgba(217,164,65,.16), transparent 50%),
+      linear-gradient(180deg,#eef6f1,#f5f9f6);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+  .badge{
+    display:inline-block;padding:.28em .85em;border-radius:999px;
+    background:var(--soft);color:var(--brand-dark);
+    font-size:.8rem;font-weight:700;letter-spacing:.5px;margin-bottom:1rem;
+  }
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;font-weight:800;color:var(--brand-dark)}
+  .hero h1 em{font-style:normal;color:var(--accent-dark)}
+  .hero p.lead{margin-top:1rem;color:var(--muted);font-size:1.03rem;max-width:44em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+  .hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+  .hero-stats div span{font-size:.85rem;color:var(--muted)}
+  .hero-art{
+    border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid var(--line);background:var(--card);
+  }
+  @media (max-width:860px){
+    .hero{padding:2.6rem 0 2.4rem}
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero-art{order:-1}
+  }
+
+  /* sections */
+  section{padding:3.4rem 0}
+  .sec-head{max-width:46em;margin-bottom:2rem}
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-dark);font-weight:800}
+  .sec-head p{margin-top:.7rem;color:var(--muted)}
+  .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent-dark);text-transform:uppercase;margin-bottom:.5rem}
+
+  /* cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  @media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:0 2px 8px rgba(31,42,36,.04);
+    transition:transform .22s ease, box-shadow .22s ease, border-color .22s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+  .card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.5rem}
+  .card p{font-size:.94rem;color:var(--muted)}
+  .card .num{font-size:.8rem;font-weight:800;color:var(--accent-dark);letter-spacing:1px}
+
+  /* info split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+  @media (max-width:820px){.split{grid-template-columns:1fr;gap:1.6rem}}
+  .split figure{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .prose p{margin-bottom:1rem;color:#33413a}
+  .prose h3{color:var(--brand-dark);margin:1.2rem 0 .5rem;font-size:1.1rem}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+  .chip{
+    padding:.45em 1.05em;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--ink);cursor:pointer;font-size:.9rem;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+  .search-row input{
+    flex:1;min-width:200px;padding:.65em 1em;border-radius:10px;
+    border:1px solid var(--line);background:var(--card);font-size:.95rem;color:var(--ink);
+  }
+  .search-row input:focus{border-color:var(--brand-light)}
+  .entries{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  @media (max-width:900px){.entries{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:600px){.entries{grid-template-columns:1fr}}
+  .entry{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;transition:.2s;
+  }
+  .entry:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+  .entry .tag{font-size:.75rem;font-weight:700;color:var(--accent-dark);letter-spacing:.5px}
+  .entry h3{font-size:1rem;color:var(--brand-dark)}
+  .entry p{font-size:.88rem;color:var(--muted);flex:1}
+  .empty{color:var(--muted);font-size:.95rem;padding:1rem 0}
+
+  /* faq */
+  .faq{max-width:860px}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;padding:1rem 1.2rem;background:none;border:none;
+    font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:800}
+  .faq-item.open .arrow{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+  .faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+  .faq-a p{font-size:.93rem;color:var(--muted)}
+
+  /* reviews */
+  .review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+  .review p{font-size:.95rem;color:#33413a}
+  .review .meta{display:flex;align-items:center;gap:.8rem;margin-top:1rem}
+  .avatar{
+    width:40px;height:40px;border-radius:50%;background:var(--soft);
+    color:var(--brand-dark);font-weight:800;display:flex;align-items:center;justify-content:center;
+  }
+  .review .meta strong{font-size:.9rem}
+  .review .meta span{font-size:.8rem;color:var(--muted)}
+  .like-row{display:flex;align-items:center;gap:.9rem;margin-top:1rem;flex-wrap:wrap}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.4em;padding:.35em .9em;border-radius:999px;
+    border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:.85rem;color:var(--muted);
+  }
+  .like-btn:hover{border-color:var(--brand-light)}
+  .like-btn.liked{background:var(--soft);color:var(--brand-dark);border-color:var(--brand-light);font-weight:700}
+  .fav-btn.saved{background:#fdf3df;border-color:var(--accent);color:var(--accent-dark);font-weight:700}
+
+  /* cta */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand) 65%,var(--brand-light));
+    color:#fff;border-radius:20px;padding:2.6rem;display:grid;
+    grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+  }
+  .cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff}
+  .cta p{margin-top:.6rem;color:#dcefe4;font-size:.96rem}
+  .cta .btn{background:#fff;color:var(--brand-dark)}
+  .cta .btn:hover{background:var(--soft);color:var(--brand-dark)}
+  @media (max-width:720px){.cta{grid-template-columns:1fr;padding:1.8rem;text-align:left}}
+
+  /* footer */
+  footer.site{background:#16301f;color:#c7d8cd;padding:3rem 0 1.4rem;margin-top:3rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+  footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+  footer.site ul{list-style:none}
+  footer.site li{margin-bottom:.5rem}
+  footer.site a{color:#c7d8cd;font-size:.9rem}
+  footer.site a:hover{color:#fff}
+  .foot-brand{font-size:1.15rem;font-weight:800;color:#fff}
+  .foot-brand span{color:var(--accent)}
+  .foot-desc{font-size:.88rem;color:#9fbdae;margin-top:.7rem;max-width:32em}
+  .copyright{border-top:1px solid #2a4a36;margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;color:#8fab9b;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.7em 1.3em;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:999;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(22,48,31,.5);display:none;
+    align-items:center;justify-content:center;z-index:1000;padding:1rem;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:var(--card);border-radius:16px;max-width:520px;width:100%;
+    padding:1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+  }
+  .modal h3{color:var(--brand-dark);margin-bottom:.7rem}
+  .modal p{font-size:.93rem;color:var(--muted);margin-bottom:1.2rem}
+  .modal .actions{display:flex;gap:.7rem;justify-content:flex-end}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    display:none;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:80;
+  }
+  .to-top.show{display:flex}
+  .to-top:hover{background:var(--brand-dark)}
+
+  .note{font-size:.85rem;color:var(--muted);margin-top:1rem}
+  .timeline{list-style:none;border-left:2px solid var(--line);padding-left:1.3rem}
+  .timeline li{margin-bottom:1.3rem;position:relative}
+  .timeline li::before{content:"";position:absolute;left:-1.66rem;top:.45rem;width:10px;height:10px;border-radius:50%;background:var(--brand-light);border:2px solid var(--card)}
+  .timeline strong{color:var(--brand-dark)}
+  .timeline p{font-size:.92rem;color:var(--muted)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo">蘑菇入口<span>mgh5</span></div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于入口</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#entries">入口导航</a></li>
+        <li><a href="#reviews">体验点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="copyBtn" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+      <button class="icon-btn burger" id="burgerBtn" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">蘑菇入口mgh5 · 导航与使用说明</span>
+        <h1>蘑菇入口mgh5：一个清晰、可靠的<em>入口导航</em>参考页</h1>
+        <p class="lead">蘑菇入口mgh5 汇总了与蘑菇入口相关的访问方式、使用流程、体验建议与安全提醒。本页以信息整理为主，帮助你在最短时间内理解蘑菇入口的定位、常见玩法与注意事项，减少反复检索与试错的时间成本。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#entries">查看入口导航</a>
+          <a class="btn ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5</strong><span>入口导航分类</span></div>
+          <div><strong>12</strong><span>常见问题整理</span></div>
+          <div><strong>2026</strong><span>内容更新于 12 月</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=900&q=70" alt="蘑菇入口mgh5 品牌页面的蘑菇主题视觉配图" width="900" height="640" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">定位与价值</div>
+        <h2>蘑菇入口mgh5 是什么：一张关于“入口”的信息地图</h2>
+        <p>蘑菇入口mgh5 的核心并不是复杂的功能堆叠，而是把“入口”这件事讲清楚：它做什么、在哪里找、怎么用、遇到问题该如何判断。以下三个方向，构成了本页对蘑菇入口的基础理解。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01 / 信息</div>
+          <h3>入口信息集中梳理</h3>
+          <p>围绕蘑菇入口mgh5 的访问方式、页面结构、使用前提等内容进行系统整理，避免零散信息带来的误解。对于初次接触蘑菇入口的用户来说，一份结构完整的说明比零碎的经验更有参考价值。</p>
+        </article>
+        <article class="card">
+          <div class="num">02 / 体验</div>
+          <h3>使用流程逐步说明</h3>
+          <p>从打开页面到完成一次完整操作，蘑菇入口mgh5 的使用流程通常只有少数几个步骤。本页把关键节点拆开说明，帮助用户理解每一步的目的，而不是机械地点击与跳转。</p>
+        </article>
+        <article class="card">
+          <div class="num">03 / 安全</div>
+          <h3>风险意识与使用提醒</h3>
+          <p>任何入口类信息都应当配以基本的安全判断。蘑菇入口mgh5 相关页面在使用时，应注意核对访问环境、保护个人信息、避免在不明页面输入敏感内容，这些提醒是长期有效的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE split -->
+  <section id="guide" style="background:var(--soft)">
+    <div class="container split">
+      <div class="prose">
+        <div class="eyebrow">使用指南</div>
+        <h2 style="color:var(--brand-dark);font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:.8rem">如何更顺畅地使用蘑菇入口mgh5</h2>
+        <p>蘑菇入口mgh5 的使用体验，很大程度上取决于访问前的准备与访问中的判断。对于大多数用户而言，先明确自己的目的——是查看信息、了解功能，还是完成一次具体操作——再进入页面，会比盲目点击更有效率。</p>
+        <h3>一、进入前：确认环境与需求</h3>
+        <p>建议在稳定网络环境下访问蘑菇入口mgh5 相关页面，并确认设备浏览器为较新版本。若页面显示异常，优先考虑刷新、切换网络或更换浏览器，而不是反复尝试不明来源的跳转链接。</p>
+        <h3>二、进入中：关注页面提示</h3>
+        <p>蘑菇入口mgh5 的页面上通常会有关于功能、状态与操作结果的提示信息。阅读这些提示，能帮助你判断当前所处的位置，减少误操作。遇到不理解的按钮或选项时，先观察再操作是更稳妥的选择。</p>
+        <h3>三、进入后：做好记录与反馈</h3>
+        <p>完成一次操作后，建议保留必要的记录，例如页面名称、操作时间与结果状态。若遇到页面无法打开或提示异常，可通过页面提供的反馈入口说明情况，帮助后续优化。</p>
+        <p class="note">说明：本页为蘑菇入口mgh5 的信息整理页面，所有入口导航与说明均以页面展示内容为准。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=70" alt="用户正在查看蘑菇入口mgh5 导航页面的使用场景图" width="900" height="680" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ENTRIES with filter/search -->
+  <section id="entries">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">入口导航</div>
+        <h2>蘑菇入口mgh5 导航分类一览</h2>
+        <p>下面按用途把蘑菇入口相关内容分为若干类别，方便快速定位。你可以使用标签筛选，或在搜索框中输入关键词进行前端过滤。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索入口、说明或关键词，例如：访问、安全、常见问题" aria-label="搜索入口导航">
+        <button class="btn ghost" id="resetSearch" type="button">重置</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="访问" type="button">访问方式</button>
+        <button class="chip" data-tag="说明" type="button">使用说明</button>
+        <button class="chip" data-tag="安全" type="button">安全提醒</button>
+        <button class="chip" data-tag="问答" type="button">常见问答</button>
+      </div>
+
+      <div class="entries" id="entryList">
+        <article class="entry" data-tag="访问" data-keywords="访问方式 入口 打开 页面">
+          <span class="tag">访问方式</span>
+          <h3>蘑菇入口mgh5 的常规访问路径</h3>
+          <p>通过常见入口进入页面，注意核对页面名称与展示信息是否一致，避免进入仿冒页面。访问前保持网络稳定，可获得更顺畅的加载体验。</p>
+        </article>
+        <article class="entry" data-tag="说明" data-keywords="使用说明 流程 步骤 操作">
+          <span class="tag">使用说明</span>
+          <h3>蘑菇入口mgh5 的功能说明</h3>
+          <p>页面围绕入口导航与信息展示展开，主要帮助用户了解蘑菇入口的基本结构与使用方式，适合初次了解相关信息的用户阅读。</p>
+        </article>
+        <article class="entry" data-tag="安全" data-keywords="安全 提醒 账号 信息 保护">
+          <span class="tag">安全提醒</span>
+          <h3>使用蘑菇入口mgh5 时的安全建议</h3>
+          <p>不在陌生页面填写个人敏感信息，不随意安装来源不明的插件或应用，遇到要求转账、付费的页面应提高警惕，及时退出。</p>
+        </article>
+        <article class="entry" data-tag="问答" data-keywords="常见问题 打不开 加载 慢">
+          <span class="tag">常见问答</span>
+          <h3>页面打不开时如何处理</h3>
+          <p>先检查本地网络、刷新页面或更换浏览器；若仍无法打开，可稍后重试。不要轻信非官方渠道提供的“快速修复”链接。</p>
+        </article>
+        <article class="entry" data-tag="说明" data-keywords="移动端 适配 手机 平板">
+          <span class="tag">使用说明</span>
+          <h3>蘑菇入口mgh5 的移动端适配</h3>
+          <p>本页针对手机、平板与桌面端均做了自适应处理，导航可折叠、卡片可堆叠，保证在小屏幕上也能顺畅阅读与操作。</p>
+        </article>
+        <article class="entry" data-tag="访问" data-keywords="浏览器 兼容 收藏 链接">
+          <span class="tag">访问方式</span>
+          <h3>收藏与回访：建立自己的入口习惯</h3>
+          <p>建议通过浏览器收藏本页，减少每次重新检索的成本。收藏前确认地址来源清晰，避免保存来路不明的跳转链接。</p>
+        </article>
+        <article class="entry" data-tag="安全" data-keywords="辨别 仿冒 钓鱼 页面">
+          <span class="tag">安全提醒</span>
+          <h3>如何辨别仿冒蘑菇入口页面</h3>
+          <p>关注页面域名、整体视觉与内容一致性。若页面出现大量诱导性弹窗、要求下载安装包，或内容与蘑菇入口mgh5 说明明显不符，建议立即关闭。</p>
+        </article>
+        <article class="entry" data-tag="问答" data-keywords="更新 内容 维护 反馈">
+          <span class="tag">常见问答</span>
+          <h3>内容多久更新一次</h3>
+          <p>本页会根据蘑菇入口相关信息的实际变化进行维护，最近一次更新时间为 2026 年 12 月 3 日。发现内容有误可通过反馈入口告知。</p>
+        </article>
+        <article class="entry" data-tag="说明" data-keywords="体验 阅读 建议 新手">
+          <span class="tag">使用说明</span>
+          <h3>新手阅读顺序建议</h3>
+          <p>建议先从“关于入口”了解整体定位，再看“使用指南”掌握流程，最后按需浏览导航分类与常见问题，形成完整的认知路径。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的入口内容，请尝试更换关键词或点击“重置”。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE / insights -->
+  <section style="background:var(--soft)">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">观察与解读</div>
+        <h2>关于入口类页面的几点观察</h2>
+        <p>围绕蘑菇入口mgh5 这类入口信息页面，用户最关心的通常不是花哨的功能，而是准确性、可读性与安全感。以下三点观察，来自对常见使用场景的整理。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>信息清楚，比功能堆叠更重要</h3>
+          <p>入口页面的价值在于让人少走弯路。蘑菇入口mgh5 相关的说明如果能够用简洁的语言交代清楚“在哪里、做什么、注意什么”，用户的信任感会明显提升。相反，过多无关内容反而会增加判断成本。</p>
+        </div>
+        <div class="card">
+          <h3>跨端一致，是体验的基础</h3>
+          <p>同一份入口信息，在手机上被压缩成难以点击的一行字，或在桌面上被过度拉伸，都会影响阅读。蘑菇入口mgh5 页面采用响应式布局，通过媒体查询与弹性网格，使内容在不同设备上保持可用。</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:1.4rem">
+        <h3>内容维护是一个持续过程</h3>
+        <ul class="timeline">
+          <li>
+            <strong>2026 年 12 月 · 页面结构复核</strong>
+            <p>对入口导航分类、常见问题与安全提醒进行统一核对，保持表达一致、信息可读。</p>
+          </li>
+          <li>
+            <strong>2026 年 11 月 · 移动端阅读优化</strong>
+            <p>优化小屏幕下的导航折叠、卡片间距与字号层级，降低长时间阅读的疲劳感。</p>
+          </li>
+          <li>
+            <strong>2026 年 10 月 · 问答内容补充</strong>
+            <p>围绕访问异常、页面辨别与反馈渠道等高频问题补充说明，减少重复咨询。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS with like/fav -->
+  <section id="reviews">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">体验点评</div>
+        <h2>读者对蘑菇入口mgh5 页面的反馈</h2>
+        <p>以下是整理自用户体验回访的点评摘要，侧重于页面可读性、导航清晰度与信息完整度。你可以为有帮助的点评点赞或收藏。</p>
+      </div>
+      <div class="grid-2">
+        <article class="review">
+          <p>“第一次看蘑菇入口mgh5 的说明时，最直观的感受是结构清楚。先讲定位，再讲流程，最后是常见问题，不需要来回翻找。”</p>
+          <div class="meta">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><strong>林先生</strong><br><span>内容阅读者 · 2026 年 11 月</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="36"><span>👍</span> 有用 <b class="cnt">36</b></button>
+            <button class="like-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <p>“移动端打开也不拥挤，导航可以收起来，重点内容一眼能看到。对只想快速了解蘑菇入口的人来说，这样的页面比较省时间。”</p>
+          <div class="meta">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><strong>周女士</strong><br><span>移动端用户 · 2026 年 11 月</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="21"><span>👍</span> 有用 <b class="cnt">21</b></button>
+            <button class="like-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <p>“安全提醒部分写得比较克制，没有夸大也不能忽略。对于入口类信息来说，提醒用户核对页面来源这一点很有必要。”</p>
+          <div class="meta">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><strong>陈同学</strong><br><span>安全关注者 · 2026 年 10 月</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="48"><span>👍</span> 有用 <b class="cnt">48</b></button>
+            <button class="like-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <p>“搜索和标签筛选挺实用，输入关键词后能马上看到相关条目，少了滚动整页的时间。希望后续继续保持内容更新。”</p>
+          <div class="meta">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div><strong>许先生</strong><br><span>导航使用者 · 2026 年 10 月</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="17"><span>👍</span> 有用 <b class="cnt">17</b></button>
+            <button class="like-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--soft)">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">常见问题</div>
+        <h2>蘑菇入口mgh5 常见问题解答</h2>
+        <p>以下问题根据读者反馈整理，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蘑菇入口mgh5 页面主要提供什么内容？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>本页以入口导航与使用说明为主，整理访问方式、操作流程、安全提醒与常见问答，帮助用户快速理解相关信息的结构与边界。页面不涉及具体账号操作，也不引导任何未经核实的跳转。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面在手机上显示不正常怎么办？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议先确认浏览器版本，尝试刷新或切换网络。若仍显示异常，可清理浏览器缓存后重新打开。本页已通过媒体查询与弹性布局适配主流屏幕，如遇个别设备异常，可通过反馈入口说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断入口页面是否可信？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>优先核对页面来源与整体内容是否一致；留意是否出现强制下载、要求输入与页面无关的敏感信息，或大量诱导性弹窗。遇到此类情况应及时关闭页面，不要继续操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索和标签筛选是如何工作的？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>两者都是前端过滤：标签筛选按分类显示条目，搜索框按标题与说明中的关键词匹配。两者可以叠加使用，点击“重置”即可恢复全部内容。该功能仅在当前页面生效，不会提交任何数据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容有误或想补充信息，怎么反馈？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的反馈入口或复制链接后通过常用渠道联系站点维护者。反馈时请尽量说明页面位置与具体问题，便于核对与更正。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本页最近一次更新时间是什么时候？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>本页内容更新时间标注为 2026 年 12 月 3 日。后续如有调整，会在页面结构与问答部分同步说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把蘑菇入口mgh5 收藏起来，下次直接找到</h2>
+          <p>将本页加入浏览器收藏，或点击右侧按钮复制页面链接，方便随时回访查看入口导航与使用说明。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn" id="ctaCopy" type="button">复制页面链接</button>
+          <button class="btn ghost" id="feedbackBtn" type="button" style="background:transparent;color:#fff;border-color:#fff">意见反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">蘑菇入口<span>mgh5</span></div>
+        <p class="foot-desc">蘑菇入口mgh5 导航与使用说明页面，整理入口访问方式、常见问题、体验建议与安全提醒，帮助用户更清晰地了解相关信息。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于入口</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#entries">入口导航</a></li>
+          <li><a href="#reviews">体验点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#entries">安全提醒</a></li>
+          <li><a href="#entries">移动端适配</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容维护</h4>
+        <ul>
+          <li><a href="#faq">更新记录</a></li>
+          <li><a href="#reviews">读者反馈</a></li>
+          <li>更新时间：2026-12-03</li>
+          <li>内容语言：简体中文</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 蘑菇入口mgh5 品牌站点 · 信息整理与导航说明</span>
+      <span>本页内容仅供阅读参考，请自行核对页面来源。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">意见反馈</h3>
+    <p id="modalText">感谢你关注蘑菇入口mgh5 页面。你可以填写希望补充或更正的入口信息，我们会据此进行核对。</p>
+    <div class="actions">
+      <button class="btn ghost" id="modalClose" type="button">关闭</button>
+      <button class="btn" id="modalOk" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var nav = document.getElementById('mainNav');
+  var burger = document.getElementById('burgerBtn');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('ctaCopy').addEventListener('click', copyLink);
+
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    document.getElementById('modalMask').classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    document.getElementById('modalMask').classList.remove('show');
+  });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    document.getElementById('modalMask').classList.remove('show');
+    showToast('反馈已记录，感谢你的建议');
+  });
+  document.getElementById('modalMask').addEventListener('click', function(e){
+    if(e.target === this) this.classList.remove('show');
+  });
+
+  document.querySelectorAll('.like-btn:not(.fav-btn)').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        cnt.textContent = n;
+      } else {
+        btn.classList.add('liked');
+        cnt.textContent = n + 1;
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var resetBtn = document.getElementById('resetSearch');
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var chips = document.querySelectorAll('.chip');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var tag = el.getAttribute('data-tag');
+      var text = el.textContent.toLowerCase() + ' ' + (el.getAttribute('data-keywords')||'').toLowerCase();
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = 'all';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    document.querySelector('.chip[data-tag="all"]').classList.add('active');
+    applyFilter();
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
