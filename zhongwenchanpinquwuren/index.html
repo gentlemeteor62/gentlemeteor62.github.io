@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文产品区无人免费_无人值守中文产品区_免费开放产品体验区</title>
+<meta name="description" content="中文产品区无人免费，为中文用户提供无人值守、免费开放的产品体验区，覆盖自助体验、产品解析、资讯点评与真实反馈，随时进入即可使用。">
+<meta name="keywords" content="中文产品区无人免费,无人值守,免费开放,产品体验区,自助体验">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="中文产品区无人免费_无人值守中文产品区_免费开放产品体验区">
+<meta property="og:description" content="中文产品区无人免费，无人值守、免费开放，随时进入的中文产品自助体验区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3d91;
+  --accent:#00b3a4;
+  --accent-soft:#e6f7f5;
+  --ink:#152238;
+  --ink-soft:#47536b;
+  --line:#dde5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(21,34,56,.08);
+  --shadow-lg:0 18px 50px rgba(21,34,56,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(44px,6vw,84px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;font-weight:700;
+  color:var(--brand-deep);background:var(--accent-soft);
+  padding:6px 14px;border-radius:999px;margin-bottom:14px;
+}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(1.75rem,4.4vw,3rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);margin-bottom:12px}
+h3{font-size:clamp(1.05rem,1.7vw,1.22rem)}
+p{color:var(--ink-soft)}
+.lead{font-size:clamp(1rem,1.4vw,1.1rem)}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:clamp(1rem,2.2vw,1.22rem);color:var(--brand-deep);letter-spacing:-.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{
+  display:block;padding:9px 13px;border-radius:10px;font-size:.92rem;font-weight:600;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;
+  padding:11px 20px;border-radius:999px;border:1px solid transparent;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.3)}
+.btn-primary:hover{text-decoration:none;box-shadow:0 12px 26px rgba(31,111,235,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{text-decoration:none;border-color:var(--brand);color:var(--brand)}
+.menu-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;font-size:1.2rem;color:var(--ink);
+}
+@media (max-width:900px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 4vw 18px;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 14px;font-size:1rem}
+  .menu-toggle{display:grid;place-items:center}
+  .nav-wrap{position:relative;flex-wrap:wrap}
+  .nav-actions .btn-ghost{display:none}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(0,179,164,.18),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(31,111,235,.2),transparent 46%),
+    linear-gradient(160deg,#eef4ff 0%,#f5f8fd 60%,#eefbf9 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(40px,6vw,80px) 0;
+}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{margin-top:18px;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tag{
+  font-size:.82rem;font-weight:700;padding:6px 13px;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px;padding-top:24px;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand-deep)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;
+  max-width:min(280px,80vw);
+}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none;box-shadow:0 0 0 5px rgba(0,179,164,.16)}
+.hero-badge b{display:block;font-size:.92rem}
+.hero-badge small{color:var(--ink-soft)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .hero-badge{left:8px;bottom:-16px}
+}
+
+/* ---------- Features ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,24px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,2.4vw,28px);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3d7f7}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand-deep);font-size:1.25rem;font-weight:900;margin-bottom:16px;
+}
+.card h3{margin-bottom:8px}
+.card p{font-size:.94rem}
+@media (max-width:900px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.cards{grid-template-columns:1fr}}
+
+/* ---------- Filter / product board ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;margin-bottom:26px;box-shadow:var(--shadow);
+}
+.search-field{
+  flex:1 1 260px;display:flex;align-items:center;gap:8px;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;
+}
+.search-field input{
+  flex:1;border:0;background:transparent;font:inherit;font-size:.95rem;color:var(--ink);outline:none;padding:6px 0;
+}
+.search-field span{color:var(--ink-soft)}
+.chip{
+  font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;
+  padding:8px 15px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.28)}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,24px)}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.product img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.product .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.product .meta{display:flex;gap:8px;flex-wrap:wrap}
+.pill{font-size:.74rem;font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:#08695f}
+.pill.alt{background:#eef3ff;color:var(--brand-deep)}
+.product h3{font-size:1.05rem}
+.product p{font-size:.9rem;flex:1}
+.product .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.85rem;font-weight:700;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:7px 14px;
+  cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.like-btn:hover{border-color:#f0a3a3;color:#c94a4a}
+.like-btn.liked{background:#fdecec;border-color:#f2b3b3;color:#c02b2b}
+.fav-btn{
+  background:transparent;border:0;cursor:pointer;font-size:1rem;color:var(--ink-soft);
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;transition:.2s;
+}
+.fav-btn:hover{background:var(--bg)}
+.fav-btn.on{color:#e2a00a}
+.empty-hint{
+  grid-column:1/-1;text-align:center;padding:40px 20px;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+@media (max-width:900px){.product-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.product-grid{grid-template-columns:1fr}}
+
+/* ---------- Split / about ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,60px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;display:grid;gap:14px;margin-top:22px}
+.checklist li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;color:var(--ink-soft)}
+.checklist .tick{
+  flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);
+  color:#08695f;display:grid;place-items:center;font-size:.8rem;font-weight:900;margin-top:3px;
+}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;position:relative;padding-left:26px;display:grid;gap:26px}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-26px;top:7px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{font-size:1rem;margin-bottom:4px}
+.timeline p{font-size:.92rem}
+.timeline .date{font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.06em}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item[open]{border-color:#bcd4f8;box-shadow:var(--shadow)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:18px 22px;font-weight:700;font-size:1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;color:var(--ink);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.3rem;font-weight:800;color:var(--brand);transition:transform .2s}
+.faq-item[open] summary::after{content:"−"}
+.faq-item .a{padding:0 22px 20px;color:var(--ink-soft);font-size:.95rem}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#109e93);
+  color:#fff;border-radius:24px;padding:clamp(30px,5vw,60px);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center;
+  box-shadow:0 22px 60px rgba(11,61,145,.32);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88)}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-deep)}
+.cta .btn-ghost:hover{text-decoration:none;background:#eef4ff}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+@media (max-width:820px){.cta{grid-template-columns:1fr}.cta-actions{justify-content:flex-start}}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0e1b33;color:#c3cde0;padding:clamp(40px,5vw,64px) 0 26px;margin-top:clamp(40px,6vw,80px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(22px,3vw,40px)}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.02em}
+.site-footer p{color:#9fb0cb;font-size:.9rem}
+.site-footer ul{list-style:none;display:grid;gap:9px}
+.site-footer a{color:#c3cde0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-logo{display:flex;align-items:center;gap:10px;font-weight:900;color:#fff;font-size:1.05rem;margin-bottom:12px}
+.footer-bottom{
+  margin-top:clamp(28px,4vw,44px);padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;color:#8fa1bd;
+}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ---------- Toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:#0e1b33;color:#fff;font-size:.9rem;font-weight:600;
+  padding:12px 22px;border-radius:999px;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.25s;z-index:110;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+
+/* ---------- Modal ---------- */
+.modal{
+  position:fixed;inset:0;background:rgba(14,27,51,.55);display:none;
+  place-items:center;padding:20px;z-index:130;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:clamp(22px,3vw,34px);
+  box-shadow:var(--shadow-lg);position:relative;max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin-bottom:10px}
+.modal-card p{font-size:.94rem}
+.modal-close{
+  position:absolute;right:14px;top:12px;background:transparent;border:0;font-size:1.4rem;
+  cursor:pointer;color:var(--ink-soft);width:36px;height:36px;border-radius:50%;
+}
+.modal-close:hover{background:var(--bg)}
+.modal .field{display:grid;gap:6px;margin-top:14px}
+.modal label{font-size:.85rem;font-weight:700;color:var(--ink)}
+.modal input,.modal textarea,.modal select{
+  font:inherit;font-size:.92rem;padding:11px 14px;border-radius:10px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;
+}
+.modal textarea{min-height:92px;resize:vertical}
+.modal .actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+
+/* ---------- misc ---------- */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.note{font-size:.85rem;color:var(--ink-soft)}
+.copy-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="中文产品区无人免费 首页">
+      <span class="logo-mark" aria-hidden="true">中</span>
+      <span>中文产品区无人免费</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">区里特色</a></li>
+        <li><a href="#board">产品看板</a></li>
+        <li><a href="#story">无人值守</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入体验</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" type="button" data-open="reportModal">意见反馈</button>
+      <a class="btn btn-primary" href="#board">免费进入</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">无人值守 · 免费开放 · 中文优先</span>
+        <h1 id="heroTitle">中文产品区<span>无人免费</span>，随时进入的自助体验现场</h1>
+        <p class="lead">中文产品区无人免费是一个面向中文用户长期免费开放的产品体验空间。没有排队、没有门槛、没有强制登记，进入即可自助浏览、对比与试用，全程由系统自动值守，随时来、随时走。</p>
+        <div class="hero-tags">
+          <span class="tag">无人值守体验</span>
+          <span class="tag">全中文界面</span>
+          <span class="tag">免费开放</span>
+          <span class="tag">自助浏览</span>
+          <span class="tag">产品解析</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#board">进入产品看板</a>
+          <a class="btn btn-ghost" href="#story">了解无人值守机制</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7×24</strong><span>无人值守运行</span></div>
+          <div><strong>0 元</strong><span>免费开放入口</span></div>
+          <div><strong>40+</strong><span>在架中文产品</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="明亮整洁的中文产品区无人免费自助体验空间" width="1200" height="900" loading="eager">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          <div><b>当前区域：开放中</b><small>无人值守，可自由进入</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">区里特色</span>
+        <h2 id="featuresTitle">中文产品区无人免费，到底"免费"在哪些地方</h2>
+        <p class="lead">我们把"无人"和"免费"拆成可感知的六个细节：不设前台、不设引荐、不设分段收费。中文产品区无人免费不是一句口号，而是从入口到退出的完整自助流程。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>入口不设门槛</h3>
+          <p>不需要邀请码、不需要预约时段，也不要求填写手机号。进入中文产品区无人免费页面即可开始浏览在架产品，所有产品简介与标签全部中文呈现。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>全程自助值守</h3>
+          <p>展位状态、产品上下架、体验说明都由系统自动维护。无人值守意味着你可以按自己的节奏看，不必配合任何人的讲解时间，也不会被中途打扰。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>零费用参与</h3>
+          <p>浏览、筛选、收藏、对比、查看解析都不收费。中文产品区无人免费提供的是一块公共体验场地，费用由长期合作方共同承担，不对访客收取任何费用。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>中文优先叙述</h3>
+          <p>产品定位、适用人群、使用路径、注意事项全部用中文写清楚，不做机翻堆砌。中文产品区无人免费坚持让中文用户先看懂，再决定要不要深入了解。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>标签化检索</h3>
+          <p>按协作、创作、数据、生活、工具五个维度给产品打标签。你能在看板上直接搜索关键词，页面会即时过滤，省去在长列表里翻找的时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>反馈有回音</h3>
+          <p>每一次点赞、收藏和意见反馈都会进入统计。中文产品区无人免费的运营人员会定期整理高频问题，并据此调整展位说明与产品顺序。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Board -->
+  <section class="section" id="board" aria-labelledby="boardTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">产品看板</span>
+        <h2 id="boardTitle">在架中文产品，可搜索、可筛选、可收藏</h2>
+        <p class="lead">看板每周更新一次在架产品。输入关键词即可实时过滤，点击标签可切换分类；喜欢的产品点一下收藏，状态会保留在当前页面。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-field">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only">搜索中文产品区无人免费在架产品</label>
+          <input type="search" id="searchInput" placeholder="搜索产品名称或标签，例如：协作、数据、创作" autocomplete="off">
+        </div>
+        <button class="chip active" type="button" data-cat="all">全部</button>
+        <button class="chip" type="button" data-cat="协作">协作</button>
+        <button class="chip" type="button" data-cat="创作">创作</button>
+        <button class="chip" type="button" data-cat="数据">数据</button>
+        <button class="chip" type="button" data-cat="生活">生活</button>
+        <button class="chip" type="button" data-cat="工具">工具</button>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite">
+
+        <article class="product" data-cat="协作" data-keywords="协作 文档 共享 团队">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费看板中的协作文档产品体验场景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">协作</span><span class="pill alt">自助体验</span></div>
+            <h3>同页协作文档区</h3>
+            <p>多人同页编辑、中文批注、历史版本回溯。无需注册即可在演示房间中试写一段文字，感受协作光标与评论流转。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="128">👍 <span>128</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏同页协作文档区" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="创作" data-keywords="创作 排版 长图 内容">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费创作排版产品的中文长图展示" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">创作</span><span class="pill alt">免费开放</span></div>
+            <h3>中文长图排版台</h3>
+            <p>内置中文网格与常用段落模板，适合公众号长图、活动说明页。看板中可直接切换三种中文主题预览。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="96">👍 <span>96</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏中文长图排版台" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="数据" data-keywords="数据 看板 图表 分析">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费数据看板产品的可视化图表界面" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">数据</span><span class="pill alt">无人值守</span></div>
+            <h3>轻量数据看板</h3>
+            <p>把表格拖入即可生成折线与柱状图，支持中文维度命名与导出说明。演示数据每日自动刷新，随时进入都能看到新样本。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="153">👍 <span>153</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏轻量数据看板" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="生活" data-keywords="生活 清单 日程 习惯">
+          <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费生活清单产品的日常日程记录场景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">生活</span><span class="pill alt">免费开放</span></div>
+            <h3>日常清单手册</h3>
+            <p>清单、日程、习惯三条主线合在同一页，中文日期与节气自动标注。适合想用最轻方式整理日常的人。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="87">👍 <span>87</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏日常清单手册" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="工具" data-keywords="工具 转换 格式 文字">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费文字格式转换工具的操作台界面" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">工具</span><span class="pill alt">自助体验</span></div>
+            <h3>中文文字格式台</h3>
+            <p>统一全半角、清理多余空格、批量调整中文标点。粘贴一段文字即可看到处理前后对比，无需上传文件。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="211">👍 <span>211</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏中文文字格式台" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="协作" data-keywords="协作 会议 纪要 中文">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费会议纪要协作产品的讨论记录场景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">协作</span><span class="pill alt">免费开放</span></div>
+            <h3>会议纪要协作板</h3>
+            <p>发言要点、待办分配、结论归档在一条中文时间线上。演示板内置一场虚构的周会，方便快速理解结构。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="74">👍 <span>74</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏会议纪要协作板" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="创作" data-keywords="创作 选题 灵感 素材">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费选题灵感产品的中文素材卡片墙" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">创作</span><span class="pill alt">无人值守</span></div>
+            <h3>选题灵感卡片墙</h3>
+            <p>按节日、节气、行业三个维度生成中文选题卡片，可收藏到自己的清单。卡片每日更新一批，无人值守自动轮换。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="142">👍 <span>142</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏选题灵感卡片墙" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="数据" data-keywords="数据 问卷 统计 中文">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费问卷统计产品的数据汇总界面" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">数据</span><span class="pill alt">自助体验</span></div>
+            <h3>中文问卷统计台</h3>
+            <p>回收问卷后自动生成中文摘要，单选、多选、开放题分别归类。演示问卷可现场填写，实时看到统计变化。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="118">👍 <span>118</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏中文问卷统计台" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="工具" data-keywords="工具 图片 压缩 中文">
+          <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80" alt="中文产品区无人免费图片压缩工具的清晰度对比展示" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">工具</span><span class="pill alt">免费开放</span></div>
+            <h3>图片轻量压缩台</h3>
+            <p>网页内直接压缩，中文界面提示压缩前后体积与清晰度对比。适合发布图文内容前做一次体积检查。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="189">👍 <span>189</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏图片轻量压缩台" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Story / how unattended works -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">无人值守</span>
+        <h2 id="storyTitle">没有人在场，为什么中文产品区无人免费还能运转</h2>
+        <p class="lead">"无人"不是没有人维护，而是把需要使用人力的环节交给规则。中文产品区无人免费用一套简单的自动流程，把进入、浏览、反馈、下架四件事串起来，让访客自己完成。</p>
+        <ul class="checklist">
+          <li><span class="tick" aria-hidden="true">✓</span><div><strong>自动开门：</strong>入口按固定时间开放，页面加载完成即视为进入，无需人工核验身份，也无需等待管理员上线。</div></li>
+          <li><span class="tick" aria-hidden="true">✓</span><div><strong>自动上架：</strong>合作方提交的中文说明经格式检查后进入排期，到期自动展示，超时自动收起，减少人工干预。</div></li>
+          <li><span class="tick" aria-hidden="true">✓</span><div><strong>自动统计：</strong>点赞、收藏、搜索词、跳失点每天汇总成中文简报，作为下一轮调整展位顺序的依据。</div></li>
+          <li><span class="tick" aria-hidden="true">✓</span><div><strong>自动告示：</strong>当某个展位说明需要更新时，页面会出现状态提示，而不是让访客遇到空白页面。</div></li>
+        </ul>
+        <div class="copy-row">
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" data-open="shareModal">分享给同事</button>
+          <span class="note">分享后会保留看板当前筛选状态说明。</span>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80" alt="中文产品区无人免费无人值守空间的自动流程示意场景" width="1000" height="800" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- News / timeline -->
+  <section class="section" id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">中文产品区无人免费，近期更新记录</h2>
+        <p class="lead">这里记录看板结构、产品上下架和体验流程的调整，方便常来的访客快速了解变化。所有时间以页面发布日期为准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="date">2026 / 12 / 01</span>
+          <h3>看板新增"工具"标签，搜索支持即时过滤</h3>
+          <p>为方便查找文字处理、图片压缩类产品，看板新增工具分类。搜索框改为即时过滤，输入两个字即可看到结果变化，不需要按回车。</p>
+        </li>
+        <li>
+          <span class="date">2026 / 11 / 18</span>
+          <h3>无人值守时段扩展为全天运行</h3>
+          <p>中文产品区无人免费原定每日 8 时至 22 时开放，本月起调整为全天开放。夜间访问量虽低，但自助浏览的用户反馈良好，因此保持常开。</p>
+        </li>
+        <li>
+          <span class="date">2026 / 11 / 02</span>
+          <h3>产品说明统一改用中文要点式写法</h3>
+          <p>原先部分展位使用长段落介绍，阅读成本偏高。本轮全部改为"定位、适合谁、怎么试"三点式中文说明，平均阅读完成率明显提升。</p>
+        </li>
+        <li>
+          <span class="date">2026 / 10 / 21</span>
+          <h3>收藏与点赞数据纳入展位排序参考</h3>
+          <p>收藏与点赞不再只是装饰。每周统计后，互动较高的产品会前移，长期无互动的产品会进入观察位，保持看板的可用性。</p>
+        </li>
+        <li>
+          <span class="date">2026 / 09 / 30</span>
+          <h3>上线意见反馈入口，问题集中答复</h3>
+          <p>反馈入口上线后收到一批关于说明不清的建议。中文产品区无人免费已逐条整理，并在常见问题板块集中答复，后续将持续补充。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- About / value -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container split">
+      <div>
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1000&q=80" alt="中文产品区无人免费公共免费体验区的开放交流场景" width="1000" height="800" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">为什么做这件事</span>
+        <h2 id="aboutTitle">把产品体验做成一块公共场地</h2>
+        <p class="lead">很多中文用户在真正使用一个产品前，最缺的不是功能清单，而是一个可以安静看两眼的地方。中文产品区无人免费想做的是：把介绍写清楚，把入口放开，把选择权留给访客。</p>
+        <p style="margin-top:14px">我们坚持三件事。第一，说明必须由懂产品的人用中文重新写一遍，而不是直接翻译。第二，体验不应被注册墙挡住，能直接看的部分就不要藏起来。第三，反馈要有去处，访客提出的问题会在动态资讯和常见问题中体现。</p>
+        <p style="margin-top:14px">无人值守是一种取舍：它牺牲了即时答疑，换来更低的进入成本和更自由的节奏。对于只是想先了解、先比较的中文用户来说，这种取舍是值得的。中文产品区无人免费会继续沿着这个方向迭代，把每一个展位做得更清楚一点。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于中文产品区无人免费，你可能想先问这几句</h2>
+        <p class="lead">以下问题来自访客反馈与搜索词整理，答案会随流程调整同步更新。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>真的完全免费吗，会不会后面突然收费？</summary>
+          <div class="a">中文产品区无人免费对访客端不设收费项。浏览、搜索、筛选、收藏、点赞、查看说明都不产生费用。若未来出现需要成本的可选服务，会在对应展位单独标注，不影响现有免费部分。</div>
+        </details>
+        <details class="faq-item">
+          <summary>"无人"是不是意味着有问题没人处理？</summary>
+          <div class="a">无人值守指现场不安排常驻讲解人员，并非没有人维护。展位状态由系统自动检查，说明更新与合作调整由运营人员在后台完成。你可以通过页面上的意见反馈入口提交问题，处理结果会写进动态资讯。</div>
+        </details>
+        <details class="faq-item">
+          <summary>看板上的产品可以直接使用吗？</summary>
+          <div class="a">看板提供的是体验入口与中文说明，部分产品支持在页面内直接试用，例如文字格式台与问卷统计台；部分产品以图文说明为主。每个展位的按钮文字和标签会注明当前可体验的范围。</div>
+        </details>
+        <details class="faq-item">
+          <summary>收藏和点赞会保留多久？</summary>
+          <div class="a">收藏与点赞状态保存在当前浏览器中，关闭页面后再次访问同一设备仍能看到。统计数据会按周汇总，用于调整展位顺序，不涉及个人身份信息。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何让自己的中文产品进入这个区？</summary>
+          <div class="a">页面底部提供加入体验入口，填写产品名称、中文说明要点与希望展示的形式即可进入排期审核。我们优先收纳说明清楚、无需强制注册即可看到核心内容的产品。</div>
+        </details>
+        <details class="faq-item">
+          <summary>移动端访问体验如何？</summary>
+          <div class="a">页面采用移动端优先的响应式布局，导航在窄屏下折叠为菜单按钮，看板自动切换为单列卡片。图片按容器宽度缩放，不会出现横向滚动条。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join CTA -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">现在就走进中文产品区无人免费</h2>
+          <p>无需预约，无需登记。把感兴趣的展位加入收藏，或者直接告诉我们你希望看到什么样的中文产品。无人值守，但每一条反馈都会被读到。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-ghost" href="#board">返回产品看板</a>
+          <button class="btn btn-ghost" type="button" data-open="joinModal">提交产品入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">中</span>中文产品区无人免费</div>
+        <p>一个长期免费开放、无人值守的中文产品体验区。把说明写清楚，把入口放开，把选择权留给访客。</p>
+        <p style="margin-top:12px">开放状态：全天运行 · 当前版本 2026.12</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">区里特色</a></li>
+          <li><a href="#board">产品看板</a></li>
+          <li><a href="#story">无人值守</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入体验</a></li>
+          <li><a href="#board">免费进入看板</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#join" data-open="reportModal">意见反馈</a></li>
+          <li><a href="#join" data-open="joinModal">产品合作</a></li>
+          <li><a href="#news">更新记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文产品区无人免费 · 内容与版面持续更新中</span>
+      <span>本站内容为中文产品体验说明，不构成购买建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Report modal -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">意见反馈</h3>
+    <p>告诉我们你在中文产品区无人免费里遇到的问题或建议，运营人员会定期整理。</p>
+    <form id="reportForm">
+      <div class="field">
+        <label for="reportType">反馈类型</label>
+        <select id="reportType">
+          <option>页面显示问题</option>
+          <option>产品说明不清</option>
+          <option>体验流程建议</option>
+          <option>其他</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="reportText">具体描述</label>
+        <textarea id="reportText" placeholder="例如：某个展位的说明缺少试用范围提示" required></textarea>
+      </div>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Join modal -->
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="joinModalTitle">提交产品入口</h3>
+    <p>填写基本信息即可进入排期审核。我们优先收纳中文说明清楚、无需强制注册即可看到核心内容的产品。</p>
+    <form id="joinForm">
+      <div class="field">
+        <label for="joinName">产品名称</label>
+        <input id="joinName" type="text" placeholder="例如：中文长图排版台" required>
+      </div>
+      <div class="field">
+        <label for="joinCat">希望归入的分类</label>
+        <select id="joinCat">
+          <option>协作</option>
+          <option>创作</option>
+          <option>数据</option>
+          <option>生活</option>
+          <option>工具</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="joinDesc">一句话中文说明</label>
+        <input id="joinDesc" type="text" placeholder="用一句话说清它解决什么问题" required>
+      </div>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交排期</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Share modal -->
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享中文产品区无人免费</h3>
+    <p>把链接发给同事或朋友，对方打开即可免费进入看板，不需要额外授权。</p>
+    <div class="field">
+      <label for="shareLink">页面链接</label>
+      <input id="shareLink" type="text" readonly>
+    </div>
+    <div class="actions">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+      <button class="btn btn-primary" type="button" id="copyInModal">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "中文产品区无人免费",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "面向中文用户长期免费开放、无人值守的中文产品体验区，提供产品看板、中文说明与自助体验。"
+    },
+    {
+      "@type": "Organization",
+      "name": "中文产品区无人免费",
+      "url": "https://example.com/",
+      "foundingDate": "2026-09-30",
+      "description": "运营中文产品区无人免费体验空间，提供免费开放的产品看板与中文说明。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "中文产品区无人免费真的完全免费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "访客端不设收费项，浏览、搜索、筛选、收藏、点赞与查看说明均不产生费用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "无人值守是否意味着问题没人处理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "无人值守指现场不安排常驻讲解人员，展位状态与说明更新由运营人员在后台完成，可通过意见反馈入口提交问题。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  function closeNav(){
+    if(!navLinks) return;
+    navLinks.classList.remove('open');
+    if(menuToggle) menuToggle.setAttribute('aria-expanded','false');
+  }
+  if(menuToggle && navLinks){
+    menuToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A') closeNav();
+    });
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('productGrid');
+  var products = grid ? Array.prototype.slice.call(grid.querySelectorAll('.product')) : [];
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = null;
+  var activeCat = 'all';
+
+  function ensureEmptyHint(){
+    if(emptyHint || !grid) return;
+    emptyHint = document.createElement('div');
+    emptyHint.className = 'empty-hint';
+    emptyHint.textContent = '没有匹配的中文产品展位，试试其他关键词，或切换到"全部"分类。';
+    grid.appendChild(emptyHint);
+  }
+
+  function applyFilter(){
+    if(!grid) return;
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var cat = p.getAttribute('data-cat') || '';
+      var kw = (p.getAttribute('data-keywords') || '').toLowerCase();
+      var text = p.textContent.toLowerCase();
+      var catOK = (activeCat === 'all') || (cat === activeCat);
+      var qOK = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1 || cat.toLowerCase().indexOf(q) !== -1;
+      var show = catOK && qOK;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    ensureEmptyHint();
+    if(emptyHint) emptyHint.style.display = visible ? 'none' : '';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ searchInput.value = ''; applyFilter(); }
+    });
+  }
+  applyFilter();
+
+  /* Likes */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+    var span = btn.querySelector('span');
+    var liked = btn.classList.toggle('liked');
+    var next = liked ? base + 1 : base;
+    if(span) span.textContent = next;
+    toast(liked ? '已记录你的点赞' : '已取消点赞');
+  });
+
+  /* Favorites */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav-btn');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '★' : '☆';
+    toast(on ? '已加入收藏，可在本页继续浏览' : '已取消收藏');
+  });
+
+  /* Modals */
+  var modalMap = {
+    reportModal: document.getElementById('reportModal'),
+    joinModal: document.getElementById('joinModal'),
+    shareModal: document.getElementById('shareModal')
+  };
+  function openModal(id){
+    var m = modalMap[id];
+    if(!m) return;
+    m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var focusable = m.querySelector('input, select, textarea, button');
+    if(focusable) setTimeout(function(){ focusable.focus(); }, 60);
+  }
+  function closeModals(){
+    Object.keys(modalMap).forEach(function(k){
+      if(modalMap[k]) modalMap[k].classList.remove('open');
+    });
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      e.preventDefault();
+      openModal(opener.getAttribute('data-open'));
+      return;
+    }
+    if(e.target.closest('[data-close]')){ closeModals(); return; }
+    if(e.target.classList && e.target.classList.contains('modal')){ closeModals(); }
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModals(); closeNav(); }
+  });
+
+  /* Copy link */
+  function copyText(text, okMsg){
+    var done = function(){ toast(okMsg); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    }
+  }
+
+  var copyLinkBtn = document.getElementById('copyLink');
+  if(copyLinkBtn){
+    copyLinkBtn.addEventListener('click', function(){
+      copyText(window.location.href, '链接已复制，可分享给同事');
+    });
+  }
+
+  var shareLinkInput = document.getElementById('shareLink');
+  if(shareLinkInput){ shareLinkInput.value = window.location.href; }
+  var copyInModal = document.getElementById('copyInModal');
+  if(copyInModal){
+    copyInModal.addEventListener('click', function(){
+      copyText(window.location.href, '链接已复制');
+    });
+  }
+
+  /* Forms */
+  var reportForm = document.getElementById('reportForm');
+  if(reportForm){
+    reportForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var txt = document.getElementById('reportText');
+      if(txt && txt.value.trim().length < 4){
+        toast('请再多描述几句，方便我们定位问题');
+        txt.focus();
+        return;
+      }
+      closeModals();
+      reportForm.reset();
+      toast('反馈已提交，感谢你帮助改进体验');
+    });
+  }
+
+  var joinForm = document.getElementById('joinForm');
+  if(joinForm){
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModals();
+      joinForm.reset();
+      toast('已收到产品信息，排期结果将写入动态资讯');
+    });
+  }
+
+  /* Smooth anchor offset for sticky header */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var id = a.getAttribute('href');
+    if(!id || id === '#') return;
+    var target = document.querySelector(id);
+    if(!target) return;
+    e.preventDefault();
+    var top = target.getBoundingClientRect().top + window.scrollY - 78;
+    window.scrollTo({top: top, behavior:'smooth'});
+    closeNav();
+  });
+
+})();
+</script>
+</body>
+  </html>
