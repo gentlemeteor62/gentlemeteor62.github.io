@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丶91丶梦幻丶mv_梦幻MV影像作品_梦幻音乐短片推荐</title>
+<meta name="description" content="丶91丶梦幻丶mv 影像作品官方页面，汇集梦幻主题 MV 短片、拍摄花絮与幕后解析，呈现光影与旋律交织的梦幻视听体验，持续更新创作故事与推荐片单。">
+<meta name="keywords" content="丶91丶梦幻丶mv,梦幻MV,梦幻音乐短片,MV影像作品,梦幻视听">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "丶91丶梦幻丶mv",
+  "url": "https://example.com/",
+  "description": "梦幻主题 MV 影像作品展示与推荐平台，收录短片、花絮与幕后解析。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "丶91丶梦幻丶mv 影像工作室",
+    "foundingDate": "2019-05-20"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#7b5cff;
+    --brand-deep:#4a2fd6;
+    --accent:#12c2b4;
+    --accent-soft:#e6fbf8;
+    --ink:#1d1a2f;
+    --ink-soft:#4c4766;
+    --bg:#f6f5ff;
+    --card:#ffffff;
+    --line:#e4e1f5;
+    --shadow:0 10px 30px rgba(74,47,214,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(900px 420px at 12% -8%, #e9e4ff 0%, rgba(233,228,255,0) 70%),
+      radial-gradient(700px 380px at 92% 4%, #dff9f5 0%, rgba(223,249,245,0) 70%),
+      var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0;}
+  .skip:focus{left:0;}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:blur(12px);
+    background:rgba(246,245,255,.86);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:1rem;min-height:68px;flex-wrap:wrap;}
+  .logo{
+    font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+    color:var(--ink);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .dot{
+    width:12px;height:12px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    box-shadow:0 0 0 4px rgba(123,92,255,.16);
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  }
+  nav.main a:hover,nav.main a:focus-visible{
+    background:#ece8ff;color:var(--brand-deep);text-decoration:none;
+  }
+  nav.main a.active{background:var(--brand);color:#fff;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+  }
+  .search-box{position:relative;display:flex;align-items:center;}
+  .search-box input{
+    width:190px;padding:.48rem .8rem .48rem 2rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(123,92,255,.18);}
+  .search-box .icon{position:absolute;left:.68rem;font-size:.85rem;color:var(--ink-soft);pointer-events:none;}
+  .search-hint{
+    position:absolute;top:110%;left:0;right:0;background:#fff;border:1px solid var(--line);
+    border-radius:12px;box-shadow:var(--shadow);padding:.4rem;font-size:.86rem;display:none;z-index:60;
+  }
+  .search-hint.show{display:block;}
+  .search-hint button{
+    display:block;width:100%;text-align:left;background:none;border:0;padding:.4rem .6rem;
+    border-radius:8px;cursor:pointer;color:var(--ink-soft);font-size:.86rem;
+  }
+  .search-hint button:hover,.search-hint button:focus-visible{background:var(--accent-soft);color:var(--brand-deep);}
+
+  /* Hero */
+  .hero{padding:3.4rem 0 2.6rem;position:relative;overflow:hidden;}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+  .kicker{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+    letter-spacing:.12em;color:var(--brand-deep);background:#ece8ff;
+    padding:.3rem .8rem;border-radius:999px;text-transform:uppercase;
+  }
+  h1{
+    font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.24;margin:1rem 0 .9rem;
+    letter-spacing:-.5px;
+  }
+  h1 .grad{
+    background:linear-gradient(100deg,var(--brand) 10%,var(--accent) 90%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{color:var(--ink-soft);font-size:1.05rem;max-width:36rem;margin:0 0 1.4rem;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+    padding:.72rem 1.4rem;font-weight:700;font-size:.95rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 20px rgba(74,47,214,.28);}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(74,47,214,.36);text-decoration:none;color:#fff;}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-deep);text-decoration:none;}
+  .hero-figure{
+    position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid #fff;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:1.2rem .95rem .8rem;
+    background:linear-gradient(to top,rgba(20,15,50,.82),rgba(20,15,50,0));
+    color:#fff;font-size:.86rem;letter-spacing:.02em;
+  }
+  .stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  }
+  .stats div{text-align:center;}
+  .stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);letter-spacing:.02em;}
+  .stats span{font-size:.82rem;color:var(--ink-soft);}
+
+  /* 通用 section */
+  section{padding:3.2rem 0;}
+  .sec-head{max-width:44rem;margin-bottom:2rem;}
+  .sec-head .tag{
+    font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+    text-transform:uppercase;
+  }
+  h2{font-size:clamp(1.42rem,2.8vw,1.95rem);line-height:1.3;margin:.4rem 0 .7rem;}
+  .sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+
+  /* 作品卡片网格 */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 4px 14px rgba(74,47,214,.06);
+    display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{
+    transform:translateY(-6px);box-shadow:0 16px 34px rgba(74,47,214,.16);border-color:#d6ceff;
+  }
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s ease;}
+  .card:hover img{transform:scale(1.04);}
+  .thumb-mask{overflow:hidden;}
+  .card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+  .card-body h3{margin:0;font-size:1.06rem;line-height:1.4;}
+  .card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:#7a7590;}
+  .chip{
+    display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);
+    background:#efeaff;border-radius:999px;padding:.15rem .6rem;
+  }
+  .card-foot{display:flex;align-items:center;gap:.5rem;margin-top:.35rem;}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.3rem;background:#f4f2ff;border:1px solid transparent;
+    color:var(--ink-soft);border-radius:999px;padding:.32rem .7rem;font-size:.8rem;cursor:pointer;
+    transition:background .15s ease,color .15s ease,border-color .15s ease;
+  }
+  .icon-btn:hover,.icon-btn:focus-visible{background:#e6e0ff;color:var(--brand-deep);}
+  .icon-btn.liked{background:var(--brand);color:#fff;}
+  .icon-btn.saved{background:var(--accent);color:#04302c;border-color:var(--accent);}
+
+  /* 筛选 */
+  .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .filters button{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+    font-size:.86rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+    transition:all .16s ease;
+  }
+  .filters button:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .filters button.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty-tip{
+    display:none;padding:2rem;text-align:center;color:var(--ink-soft);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .empty-tip.show{display:block;}
+
+  /* 解析区 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+  .split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;}
+  .split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .split figcaption{font-size:.8rem;color:#7a7590;padding:.6rem .8rem;background:#fff;}
+  .prose p{color:var(--ink-soft);font-size:.98rem;margin:0 0 1rem;}
+  .prose strong{color:var(--ink);}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline::before{
+    content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(to bottom,var(--brand),var(--accent));opacity:.45;
+  }
+  .timeline li{position:relative;padding:0 0 1.5rem 2.4rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(123,92,255,.12);
+  }
+  .timeline time{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.06em;}
+  .timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem;}
+  .timeline p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.75rem;max-width:56rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+  .faq-q{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+    color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand-deep);}
+  .faq-q .arrow{transition:transform .2s ease;color:var(--brand);flex:0 0 auto;}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+    padding:0 1.15rem;color:var(--ink-soft);font-size:.94rem;
+  }
+  .faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem;}
+
+  /* 评论 */
+  .comment-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);}
+  .comment-block h3{margin-top:0;font-size:1.1rem;}
+  .comment-item{display:flex;gap:.8rem;padding:.85rem 0;border-top:1px solid #f0edfb;}
+  .comment-item:first-of-type{border-top:0;}
+  .avatar{
+    flex:0 0 40px;width:40px;height:40px;border-radius:50%;
+    display:grid;place-items:center;font-weight:800;color:#fff;font-size:.9rem;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+  }
+  .comment-item .c-body{font-size:.9rem;}
+  .comment-item .c-name{font-weight:700;color:var(--ink);font-size:.9rem;}
+  .comment-item p{margin:.15rem 0 0;color:var(--ink-soft);}
+  .comment-actions{display:flex;gap:.9rem;align-items:center;margin-top:.9rem;flex-wrap:wrap;}
+  .hidden-comments{display:none;}
+  .hidden-comments.show{display:block;}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;
+    box-shadow:0 10px 30px rgba(0,0,0,.22);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);display:none;z-index:110;
+  }
+  #toTop.show{display:block;}
+
+  /* 页脚 */
+  footer.site{
+    background:linear-gradient(160deg,#221a44,#2c2160 60%,#1b3f4f);
+    color:#d9d5f2;padding:3rem 0 1.6rem;margin-top:2rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+  footer.site a{color:#c9c3ea;font-size:.88rem;}
+  footer.site a:hover,footer.site a:focus-visible{color:#fff;}
+  footer.site p{font-size:.88rem;color:#b3adcf;margin:0 0 .8rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+    font-size:.8rem;color:#a49dc4;
+  }
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .split{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .search-box input{width:150px;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    nav.main{order:3;flex-basis:100%;margin-left:0;display:none;}
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem;}
+    nav.main a{padding:.6rem .8rem;border-radius:10px;}
+    .search-box{order:2;margin-left:auto;}
+    .search-box input{width:130px;}
+    .stats{grid-template-columns:1fr;gap:.6rem;}
+    .cards{grid-template-columns:1fr;}
+    section{padding:2.4rem 0;}
+    .hero{padding:2.2rem 0 1.8rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .comment-block{padding:1.05rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>丶91丶梦幻丶mv</a>
+    <div class="search-box" role="search">
+      <span class="icon" aria-hidden="true">🔍</span>
+      <input id="searchInput" type="search" placeholder="搜索作品或主题" aria-label="搜索梦幻MV作品" autocomplete="off">
+      <div class="search-hint" id="searchHint" role="listbox" aria-label="搜索建议"></div>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#story">创作理念</a></li>
+        <li><a href="#insight">幕后解析</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">Dream Visual Studio</span>
+          <h1 id="hero-title">把旋律拍成<span class="grad">梦的形状</span>：丶91丶梦幻丶mv 影像档案</h1>
+          <p class="lead">这里收录以“梦幻”为基调的 MV 音乐短片：柔光滤镜、漂浮镜头与层层叠叠的和声画面。每一支丶91丶梦幻丶mv 都从一句旋律出发，在光影、色彩与情绪之间找到属于它的梦境入口。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">浏览作品合集</a>
+            <a class="btn btn-ghost" href="#insight">看幕后解析</a>
+          </div>
+          <div class="stats" role="list">
+            <div role="listitem"><strong>68</strong><span>支梦幻 MV 短片</span></div>
+            <div role="listitem"><strong>24</strong><span>组幕后拍摄花絮</span></div>
+            <div role="listitem"><strong>9.2</strong><span>观众平均期待分</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=70" alt="梦幻夜景中的星光与流动光轨，对应丶91丶梦幻丶mv 的梦境视觉基调" width="1000" height="750" loading="eager">
+          <figcaption>梦幻 MV 的核心视觉：夜色、星光与漂浮的光。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Selected Works</span>
+        <h2 id="works-title">梦幻 MV 作品精选</h2>
+        <p>按主题筛选你感兴趣的方向：从夜航、雨季到星河与回声，每支短片都标注了其视觉语言与情绪关键词，方便你快速找到与当下心境接近的那一支。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品主题筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="night">夜色</button>
+        <button data-filter="rain">雨季</button>
+        <button data-filter="star">星河</button>
+        <button data-filter="echo">回声</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="night" data-title="夜航梦境 视觉短片">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="夜航梦境中的城市灯火与列车光影，梦幻 MV 夜色主题画面" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">夜色</span>
+            <h3>夜航梦境 Visual Short</h3>
+            <p>以城市深夜为背景，列车穿行与霓虹残影交替，用长曝光镜头记录主角在梦与醒之间往返的一夜。</p>
+            <div class="meta"><span>03:42</span><span>·</span><span>2026 春季</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" aria-label="喜欢夜航梦境">♡ <span class="like-count">126</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏夜航梦境">收藏</button>
+              <button class="icon-btn copy" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="rain" data-title="雨季来信 视觉短片">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1438449805896-28a666819a20?auto=format&fit=crop&w=800&q=70" alt="雨季来信中的雨滴与窗面水痕，梦幻 MV 雨季主题画面" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">雨季</span>
+            <h3>雨季来信 Music Film</h3>
+            <p>雨水落在玻璃与琴键上，画面以冷暖交错的方式呈现一封迟到的信，把思念压缩成湿漉漉的三分钟。</p>
+            <div class="meta"><span>03:08</span><span>·</span><span>2026 雨季</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" aria-label="喜欢雨季来信">♡ <span class="like-count">98</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏雨季来信">收藏</button>
+              <button class="icon-btn copy" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="star" data-title="星河漫游 影像作品">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="星河漫游中的银河与旷野，梦幻 MV 星河主题画面" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">星河</span>
+            <h3>星河漫游 Dream Visual</h3>
+            <p>把镜头架在旷野之上，用银河移动与少年奔跑建立节奏，整支短片像一次缓慢升空的深呼吸。</p>
+            <div class="meta"><span>04:15</span><span>·</span><span>2026 夏夜</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" aria-label="喜欢星河漫游">♡ <span class="like-count">203</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏星河漫游">收藏</button>
+              <button class="icon-btn copy" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="echo" data-title="回声走廊 影像短片">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="回声走廊中的舞台光束与人影，梦幻 MV 回声主题画面" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">回声</span>
+            <h3>回声走廊 Echo Short</h3>
+            <p>空旷空间里的声场与光束，被剪成一段反复折返的画面。人声退场后，只剩回声在走廊尽头的暖光里消散。</p>
+            <div class="meta"><span>03:26</span><span>·</span><span>2026 秋初</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" aria-label="喜欢回声走廊">♡ <span class="like-count">77</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏回声走廊">收藏</button>
+              <button class="icon-btn copy" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="night" data-title="午夜泳池 影像短片">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?auto=format&fit=crop&w=800&q=70" alt="午夜泳池的水面反光与蓝色光斑，梦幻 MV 夜色主题画面" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">夜色</span>
+            <h3>午夜泳池 Night Pool</h3>
+            <p>水面折射出破碎的灯，人物在水下与水面之间来回切换，用限定的冷色调讲一段安静的自我对话。</p>
+            <div class="meta"><span>02:58</span><span>·</span><span>2026 盛夏</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" aria-label="喜欢午夜泳池">♡ <span class="like-count">164</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏午夜泳池">收藏</button>
+              <button class="icon-btn copy" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="star" data-title="云端之上 影像短片">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=800&q=70" alt="云端之上的云海与天光，梦幻 MV 星河主题画面" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">星河</span>
+            <h3>云端之上 Above Clouds</h3>
+            <p>云层被逆光切成薄片，镜头贴着机翼缓缓前行，梦幻 MV 也可以拥有轻盈开阔的呼吸感。</p>
+            <div class="meta"><span>03:33</span><span>·</span><span>2026 初冬</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" aria-label="喜欢云端之上">♡ <span class="like-count">141</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏云端之上">收藏</button>
+              <button class="icon-btn copy" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前主题下暂无作品，试试切换到“全部”看看其他梦幻 MV。</p>
+    </div>
+  </section>
+
+  <!-- 创作理念 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="梦幻 MV 拍摄现场的灯光与镜头设备，体现影像制作过程" width="900" height="720" loading="lazy">
+          <figcaption>拍摄现场：用一盏柔光灯决定整支短片的情绪温度。</figcaption>
+        </figure>
+        <div class="prose">
+          <span class="tag" style="font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);">Our Approach</span>
+          <h2 id="story-title">梦幻不是滤镜，而是叙事方式</h2>
+          <p>在丶91丶梦幻丶mv 的创作逻辑里，“梦幻”从来不是简单套一层柔光。它更像一种叙事策略：当现实中的情绪过满、语言无法承接时，画面便替人物开口说话。于是我们保留失焦、保留过曝的一小段高光，也保留镜头移动时轻微的滞后感。</p>
+          <p><strong>光先于台词。</strong>每一支梦幻 MV 都先确定一束主光，再决定场景。暖色的光承担回忆，冷色的光承担距离，跳动的光则让人物始终处在将醒未醒的边缘。观众不必理解剧情，也能感受到情绪的方向。</p>
+          <p><strong>声音塑造空间。</strong>在剪辑之前，先做声音设计：把雨声、风声、火车经过的低频提前铺进去，画面就自然有了纵深。梦幻 MV 的“空”不是没有内容，而是给声音与呼吸留出位置。</p>
+          <p><strong>节奏克制。</strong>镜头可以慢，但情绪必须有推进。我们把作品长度控制在三到四分钟，把最浓的情绪放在最后一分钟，让整支丶91丶梦幻丶mv 在结尾处完成一次轻轻的落地。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 幕后解析 -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Behind The Lens</span>
+        <h2 id="insight-title">幕后解析：梦幻 MV 的三个关键工序</h2>
+        <p>从分镜到调色，梦幻影像的质感来自可以被复述的方法。下面把这些工序拆开，给同样热爱影像表达的人一些可借鉴的路径。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="梦幻 MV 分镜脚本与镜头调度的准备工作" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">01 分镜</span>
+            <h3>先画情绪，再画镜头</h3>
+            <p>分镜表里除了景别与机位，还增加一栏“情绪值”。当情绪值不足以支撑一个长镜头时，就用短切把节奏推快，避免画面变得空洞。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="梦幻 MV 拍摄使用的相机与电影镜头，体现影像质感" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">02 拍摄</span>
+            <h3>让镜头比人物慢半拍</h3>
+            <p>轻微的运动滞后会让画面带上梦境感。我们用稳定器控制移动速度，让人物先走、镜头后跟，形成一段被拉长的注视。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb-mask"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="梦幻 MV 后期调色工作界面与色彩分层" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">03 调色</span>
+            <h3>把高光留在梦的那一侧</h3>
+            <p>调色时抬升阴影中的蓝，压低高光的锐度，让亮部轻微溢出。这种处理让画面保留柔和的光晕，也让观众情绪更容易被托住。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Updates</span>
+        <h2 id="timeline-title">梦幻 MV 更新动态</h2>
+        <p>持续记录影像创作与发布节奏，方便关注丶91丶梦幻丶mv 的观众了解下一支短片的方向与时间。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026.12.03</time>
+          <h3>冬季主题合集进入最后调色</h3>
+          <p>新一轮梦幻 MV 以雪地、暖灯与呼吸白雾为视觉母题，预计十二月下旬上线，片单将同步补充到作品区。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>幕后花絮栏目新增设备笔记</h3>
+          <p>公开三组拍摄设备与镜头组合记录，说明在不同夜景条件下如何兼顾柔和光感与画面解析力。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-06">2026.10.06</time>
+          <h3>《回声走廊》回声实验版上线</h3>
+          <p>基于原片重新设计声场的版本发布，把走廊混响延展到四十二秒，形成一段几乎独立的音频叙事。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-21">2026.08.21</time>
+          <h3>夏日星河主题作品累计播放突破百万</h3>
+          <p>星河主题的梦幻 MV 成为年度最受欢迎方向，创作者同步分享了一版未调色的原始片段。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ + 评论 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">问答与讨论</span>
+        <h2 id="faq-title">关于梦幻 MV 的常见问题</h2>
+        <p>整理观众最常问的几个问题，也欢迎在下方评论区留下你的观看感受与拍摄想法。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">梦幻 MV 与普通音乐短片最大的区别是什么？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>区别在于叙事重心：普通音乐短片更依赖情节推进，而梦幻 MV 更依赖情绪与氛围的推进。它允许画面在某个瞬间停下来，让光、风声或一次呼吸承担表达工作，观众的感受先于理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有专业设备也能拍出梦幻感吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。梦幻感的关键在光的控制与节奏的克制，而不是设备清单。一块柔光布、一盏暖色灯，加上稳定的手持或简单三脚架，就足以完成一支有情绪的小短片。把镜头的移动速度降下来，效果往往立竿见影。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品区多久更新一次？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>通常每月至少更新一支梦幻 MV，遇到季节主题合集时会集中释出两到三支。更新动态会提前记录在时间线中，便于关注最新影像。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在哪里观看完整版短片？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>完整版会在作品页卡片发布后开放入口，同时提供高清与移动端两种版本。部分幕后花絮作为独立内容单独整理，不占用正片时长。</p></div>
+        </div>
+      </div>
+
+      <div class="comment-block" id="comments" style="margin-top:2.2rem;">
+        <h3>观众讨论（<span id="commentCount">3</span>）</h3>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">梦</div>
+          <div class="c-body">
+            <div class="c-name">深夜看片人</div>
+            <p>《夜航梦境》最后那个列车尾灯离开的镜头太戳了，明明什么都没说，但情绪全在光里。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">星</div>
+          <div class="c-body">
+            <div class="c-name">星河漫游者</div>
+            <p>星河那一支的运镜很克制，银河移动和奔跑的节奏对上了，看完像是深呼吸了一次。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">雨</div>
+          <div class="c-body">
+            <div class="c-name">雨季收信人</div>
+            <p>雨声铺得很细，耳机看和扬声器看完全是两种感受，建议戴耳机再重看一遍。</p>
+          </div>
+        </div>
+        <div class="hidden-comments" id="hiddenComments">
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">回</div>
+            <div class="c-body">
+              <div class="c-name">回声实验员</div>
+              <p>回声走廊的混响版本很惊喜，空间感被拉长以后，画面甚至变得更安静了。</p>
+            </div>
+          </div>
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">灯</div>
+            <div class="c-body">
+              <div class="c-name">灯光练习生</div>
+              <p>幕后解析里说的“高光留在梦的那一侧”给了我很大启发，今晚就去试一组冷色夜景。</p>
+            </div>
+          </div>
+        </div>
+        <div class="comment-actions">
+          <button class="icon-btn" id="loadMoreComments">展开更多讨论</button>
+          <button class="icon-btn" id="shareBtn">分享页面</button>
+          <button class="icon-btn" id="feedbackBtn">反馈建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>丶91丶梦幻丶mv</h4>
+        <p>专注梦幻主题 MV 影像作品的创作与整理，用光、声音与节奏构建可被记住的三分钟梦境。</p>
+        <p>影像合作与内容授权欢迎通过站内反馈入口联系。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#story">创作理念</a></li>
+          <li><a href="#insight">幕后解析</a></li>
+          <li><a href="#timeline">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#works">夜色梦幻 MV</a></li>
+          <li><a href="#works">雨季音乐短片</a></li>
+          <li><a href="#works">星河影像作品</a></li>
+          <li><a href="#works">回声视觉实验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于内容</h4>
+        <p>页面内容围绕梦幻 MV 的创作方法、作品片单与更新记录持续维护，图片素材来自公开图库，仅作视觉氛围示意。</p>
+        <p>最后更新：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 丶91丶梦幻丶mv 影像工作室 · 保留所有权利</span>
+      <span>梦幻 MV · 音乐短片 · 影像解析</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 筛选 */
+  var filterBtns = document.querySelectorAll('.filters button');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filterBtns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function (card) {
+        var match = f === 'all' || card.getAttribute('data-cat') === f;
+        card.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if (liked) {
+        countEl.textContent = n - 1;
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed', 'false');
+        btn.firstChild.nodeValue = '♡ ';
+      } else {
+        countEl.textContent = n + 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed', 'true');
+        btn.firstChild.nodeValue = '♥ ';
+        showToast('已标记喜欢，谢谢你的回应');
+      }
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已取消收藏' : '已收藏这支梦幻 MV');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.icon-btn.copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var url = location.href.split('#')[0] + (btn.getAttribute('data-url') || '');
+      function done() { showToast('作品链接已复制'); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, function () { showToast('复制失败，请手动选择地址栏'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) { showToast('复制失败，请手动选择地址栏'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: location.href }).catch(function () {});
+    } else {
+      showToast('提示：可直接复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var feedbackBtn = document.getElementById('feedbackBtn');
+  feedbackBtn.addEventListener('click', function () {
+    var msg = window.prompt('欢迎写下你对梦幻 MV 的观看感受或改进建议：', '');
+    if (msg && msg.trim()) {
+      showToast('反馈已记录，感谢你的建议');
+    } else if (msg !== null) {
+      showToast('内容为空，未提交反馈');
+    }
+  });
+
+  /* 评论展开 */
+  var loadMore = document.getElementById('loadMoreComments');
+  var hidden = document.getElementById('hiddenComments');
+  loadMore.addEventListener('click', function () {
+    var shown = hidden.classList.toggle('show');
+    loadMore.textContent = shown ? '收起讨论' : '展开更多讨论';
+    document.getElementById('commentCount').textContent = shown ? '5' : '3';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 搜索 */
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var suggestions = [
+    '夜航梦境', '雨季来信', '星河漫游', '回声走廊',
+    '午夜泳池', '云端之上', '闪光视觉', '调色光影'
+  ];
+  function renderHint(kw) {
+    var list = suggestions.filter(function (s) { return s.indexOf(kw) > -1; });
+    if (kw && list.length === 0) {
+      hint.innerHTML = '<button type="button" data-kw="' + kw.replace(/[<>&"]/g, '') + '">搜索“' + kw.replace(/[<>&]/g, '') + '” · 暂无直接结果，试试其他关键词</button>';
+    } else {
+      var items = (kw ? list : suggestions.slice(0, 5));
+      hint.innerHTML = items.map(function (s) {
+        return '<button type="button" data-kw="' + s + '">' + s + ' · 梦幻 MV</button>';
+      }).join('');
+    }
+    hint.classList.add('show');
+  }
+  input.addEventListener('input', function () {
+    renderHint(input.value.trim());
+  });
+  input.addEventListener('focus', function () {
+    renderHint(input.value.trim());
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      var kw = input.value.trim();
+      if (kw) {
+        doSearch(kw);
+      }
+    }
+  });
+  hint.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (b) {
+      input.value = b.getAttribute('data-kw');
+      doSearch(input.value);
+    }
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.search-box')) hint.classList.remove('show');
+  });
+
+  function doSearch(kw) {
+    hint.classList.remove('show');
+    var lower = kw.toLowerCase();
+    var matched = cards.filter(function (c) {
+      return (c.getAttribute('data-title') + c.textContent).toLowerCase().indexOf(lower) > -1;
+    });
+    if (matched.length === 0) {
+      cards.forEach(function (c) { c.style.display = ''; });
+      filterBtns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-filter') === 'all'); });
+      emptyTip.classList.add('show');
+      emptyTip.textContent = '没有找到与“' + kw + '”直接相关的梦幻 MV，已为你显示全部作品。';
+      showToast('未找到匹配作品，已恢复全部列表');
+    } else {
+      cards.forEach(function (c) { c.style.display = 'none'; });
+      matched.forEach(function (c) { c.style.display = ''; });
+      emptyTip.classList.remove('show');
+      showToast('找到 ' + matched.length + ' 支与“' + kw + '”相关的作品');
+      document.getElementById('works').scrollIntoView({ behavior: 'smooth' });
+    }
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
